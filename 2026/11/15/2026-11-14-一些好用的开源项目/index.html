@@ -1,0 +1,855 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"><title>最近总结的一些好用的开源项目 | Z☡z·时光</title><meta name="keywords" content="开源,效率工具,Windows,软件推荐"><meta name="author" content="liuxk"><meta name="copyright" content="liuxk"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#f7f9fe"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-touch-fullscreen" content="yes"><meta name="apple-mobile-web-app-title" content="最近总结的一些好用的开源项目"><meta name="application-name" content="最近总结的一些好用的开源项目"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="#f7f9fe"><meta property="og:type" content="article"><meta property="og:title" content="最近总结的一些好用的开源项目"><meta property="og:url" content="http://www.liuxk.online/2026/11/15/2026-11-14-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/index.html"><meta property="og:site_name" content="Z☡z·时光"><meta property="og:description" content="花了一周时间把手里在用的开源工具重新盘了一遍，挑出 6 个项目：Windows 消息胶囊、macOS 晾截图、电视去广告 + 换桌面组合拳、紫微排盘引擎、用户名溯源。全部附 GitHub 地址和安装步骤。"><meta property="og:locale" content="zh-CN"><meta property="og:image" content="https://bu.dusays.com/2026/11/15/6af9b06e0cabc.webp"><meta property="article:author" content="liuxk"><meta property="article:tag" content="博客,anzhiyu,Hexo,零碎記憶,记忆"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://bu.dusays.com/2026/11/15/6af9b06e0cabc.webp"><meta name="description" content="花了一周时间把手里在用的开源工具重新盘了一遍，挑出 6 个项目：Windows 消息胶囊、macOS 晾截图、电视去广告 + 换桌面组合拳、紫微排盘引擎、用户名溯源。全部附 GitHub 地址和安装步骤。"><link rel="shortcut icon" href="/favicon.ico"><link rel="canonical" href="http://www.liuxk.online/2026/11/15/2026-11-14-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/"><link rel="preconnect" href="//cdn.cbd.int"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta name="google-site-verification" content="xxx"/><meta name="baidu-site-verification" content="code-xxx"/><meta name="msvalidate.01" content="xxx"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.cbd.int/@fancyapps/ui@5.0.28/dist/fancybox/fancybox.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/swiper.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  linkPageTop: {"enable":true,"title":"与数百名博主无限进步","addFriendPlaceholder":"昵称（请勿包含博客等字样）：\n网站地址（要求博客地址，请勿提交个人主页）：\n头像图片url（请提供尽可能清晰的图片，我会上传到我自己的图床）：\n描述：\n站点截图（可选）：\n"},
+  peoplecanvas: undefined,
+  postHeadAiDescription: {"enable":true,"gptName":"AnZhiYu","mode":"local","switchBtn":false,"btnLink":"https://afdian.net/item/886a79d4db6711eda42a52540025c377","randomNum":3,"basicWordCount":1000,"key":"xxxx","Referer":"https://xx.xx/"},
+  diytitle: {"enable":true,"leaveTitle":"w(ﾟДﾟ)w 不要走！再看看嘛！","backTitle":"♪(^∇^*)欢迎肥来！"},
+  LA51: undefined,
+  greetingBox: {"enable":true,"default":"新年快乐![烟花]","list":[{"greeting":"晚安😴","startTime":0,"endTime":5},{"greeting":"早上好鸭👋, 祝你一天好心情！","startTime":6,"endTime":9},{"greeting":"上午好👋, 状态很好，鼓励一下～","startTime":10,"endTime":10},{"greeting":"11点多啦, 在坚持一下就吃饭啦～","startTime":11,"endTime":11},{"greeting":"午安👋, 宝贝","startTime":12,"endTime":14},{"greeting":"🌈充实的一天辛苦啦！","startTime":14,"endTime":17},{"greeting":"下班喽，奖励一顿丰盛的大餐吧🍔。","startTime":18,"endTime":19},{"greeting":"晚上好👋, 在属于自己的时间好好放松😌~","startTime":20,"endTime":24}]},
+  twikooEnvId: 'https://xktwikoo.liuxk.online',
+  commentBarrageConfig:{"enable":true,"maxBarrage":1,"barrageTime":4000,"accessToken":"","mailMd5":""},
+  music_page_default: "nav_music",
+  root: '/',
+  preloader: {"source":3},
+  friends_vue_info: undefined,
+  navMusic: true,
+  mainTone: undefined,
+  authorStatus: {"skills":["🤖️ 数码科技爱好者","🔍 分享与热心帮助","🏠 智能家居小能手","🔨 设计开发一条龙","🤝 专修交互与设计","🏃 脚踏实地行动派","🧱 团队小组发动机","💢 壮汉人狠话不多"]},
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":true,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"简","rightMenuMsgToTraditionalChinese":"转为繁体","rightMenuMsgToSimplifiedChinese":"转为简体"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":330},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    simplehomepage: true,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"copy":true,"copyrightEbable":false,"limitCount":50,"languages":{"author":"作者: liuxk","link":"链接: ","source":"来源: Z☡z·时光","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。","copySuccess":"复制成功，复制和转载请标注本文地址"}},
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"你已切换为繁体","cht_to_chs":"你已切换为简体","day_to_night":"你已切换为深色模式","night_to_day":"你已切换为浅色模式","bgLight":"#425AEF","bgDark":"#1f1f1f","position":"top-center"},
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.cbd.int/flickr-justified-gallery@2.1.2/dist/fjGallery.min.js',
+      css: 'https://cdn.cbd.int/flickr-justified-gallery@2.1.2/dist/fjGallery.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: true,
+  isAnchor: false,
+  shortcutKey: undefined,
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  configTitle: 'Z☡z·时光',
+  title: '最近总结的一些好用的开源项目',
+  postAI: '',
+  pageFillDescription: '一、fly-island：把 iPhone 的「灵动岛」搬到 Windows 桌面, 它解决的问题, 核心能力, 安装, 二、Tendedero：截图和剪贴板全挂到屏幕顶上晒着, 它解决的问题, 核心能力, 这套手势是我见过最顺的, 安装, 三、给电视「去广告 + 换桌面」：两个项目打配合, 3.1 CleanYourTV —— 把广告服务和预装「关掉」, 3.2 Aerial —— 国产电视能用的干净桌面, 两个怎么配合用, 四、ziwei-doushu：把紫微斗数排盘算法摊开源了, 它是什么, 技术上有意思的地方, 安装 x2F 本地跑起来, 五、Sherlock：一个用户名查遍全网, 它解决的问题, 典型输出, 安装, 常用姿势, 最后最近把手上在用的开源工具重新盘了一遍筛的标准只有一条装完之后我第二天还会打开它点开截图好看实际用两次就吃灰的项目太多了这一轮全砍掉最后剩下组一共个项目电视那一节是两个工具打配合从桌面到电视从工作到玄学跨度有点大但每一个都是我自己在用的一把的灵动岛搬到桌面项目地址协议平台它解决的问题写代码的时候最烦的不是难是切窗口在一个软件里音乐在另一个要翻译还得开网页代码复制粘贴来回跳中途再来条微信消息一上午过去正事没干几行把这些东西全塞进屏幕顶部一条可折叠的小胶囊里需要的时候展开用完收起作者管这叫灵动岛我觉得更像桌面版的仪表盘核心能力微信邮箱消息直接弹到岛上一条一张卡片显示谁发的说了什么不用切过去看微信免打扰的会话只在有人你时才提示状态灯跑到哪一步要不要你批准改文件直接在岛上点允许拒绝同步歌词收起的岛上只显示当前那句播到哪算哪文件中转文件拖到岛上暂存切完窗口再拖出去只记路径不复制不占空间图文剪贴板快捷翻译待办笔记日历技术上用安装包不大运行时内存占用也控制得不错安装打开下载安装不放心可以先开在线预览是真实界面演示数据不用装装完按这几步配置才有完整体验设置消息开启微信提醒需要给它通知访问权限且本身开着系统通知微信需要电脑版保持登录并开启任务栏提醒设置邮箱填授权码不是登录密码支持设置接入安装钩子后重启对应工具生效隐私方面做得比较克制密钥存凭据管理器邮件只同步邮件头正文按需读不改变已读状态通知只留内存不落盘二截图和剪贴板全挂到屏幕顶上晒着项目地址新项目日榜周榜双榜协议代码平台它解决的问题先讲个我自己的毛病桌面上长期堆着几十张截图全都是等一下要用的结果一张都没用上后来连哪张是哪张都认不出这个词是西班牙语的晾衣绳它做的事跟名字一样朴素每张截图每次复制都挂到屏幕顶部的一根细线上像晾衣服一样晾着鼠标移到菜单栏中间线就滑下来移开它自己收回去核心能力截图不再落桌面首次启动它会问你要不要接管系统截图接管之后右下角的浮动缩略图关掉不再自动存桌面截完立刻挂到线上退出应用时原设置自动恢复录屏也能挂缩略图上带播放键长按可以直接裁剪复制的文字也挂上去一段文字变成一张便签长得像从备忘录里撕下来的纸会渲染代码保持原样复制的链接挂成链接卡复制的图片照样挂密码框密码管理器标记的私密内容通用剪贴板跨设备复制都不会被挂上去搜索线上的一切用本机读截图里的字便签和链接的内容也一起搜这套手势是我见过最顺的操作效果点一下复制便签复制出来还带着格式长按打开标注便签则进入编辑拖进应用发送一份副本原图仍然留在线上拖到文件夹存进去从线上离开右键图钉钉住之后新截图不会把它挤走拖到废纸篓点叉丢掉能反悔点击多选一次复制删除拖走里右键图片也能直接挂上去更难得的是它的克制无账号无网络无统计全在本机跑种语言含简体中文安装一行或者从下载拖进应用程序应用已做签名并通过公证打开不会弹无法验证开发者想自己编译三个要注意的只有起没有它的核心玩法就是贴着菜单栏顶部换平台要重做交互官网提供了浏览器在线试玩不用装就能看手感值得先点一下再决定要不要装代码是但名字和图标不在授权范围内拿来二次开发的话要自己起个名字三给电视去广告换桌面两个项目打配合智能电视有两个顽疾其实是两件事开机广告首页推荐流一堆用不上的预装还偷偷把使用数据传回去桌面被厂商锁死想换个干净的不让你换下面这两个项目一人管一半把广告服务和预装关掉项目地址年月周榜第一协议平台先说清楚它不是个而是一套去广告清单一组工具一个小桌面的仓库原理很朴素电视和手机一样有调试桥打开之后用把厂商的遥测广告服务内容推荐行和预装包禁用掉注意是禁用不是卸载所以一条命令就能完整还原它真正厉害的地方不是代码是清单个机型个品牌种语言全是网友一台一台试出来的配套的启动器只有纯为内存的电视优化没有后台服务没有联网权限这个项目今年月出过圈作者发了一条给父母家电视做改造的前后对比万浏览两周内万周榜第一家媒体报道安装大约分钟电视设置设备偏好设置关于连按版本号次返回开发者选项打开调试如果有网络调试调试也一起打开电视保持开机电脑用打开这个目录把仓库里的粘给助手填上你的电视型号跟着勾选清单走必须助手要复用仓库里的和备份桌面守护还原记录都在里面不想用也能手动跑里有完整命令应用清单一键还原边界要说清楚只能做去广告那一半不让第三方接手桌面三星海信不支持没有官方给了这几个平台关追踪的替代方案少数国行拒绝安装任何第三方桌面全局开关里把调试关掉再离开网络是明文端口属于安全风险国产电视能用的干净桌面项目地址新项目国产电视圈口碑项目协议平台另有版支持的启动器在原生上很顺但国产电视固件经常不让你换桌面设了默认桌面待机醒来又蹦回自带的甚至直接把第三方清掉就是专治这个的一个参照做的桌面把小米雷鸟创维海信索尼极米这些国产固件的坑基本都踩过一遍左原厂桌面右换上之后它怎么抢回桌面用一个无障碍服务盯着前台窗口原桌面一出现就切回来只看哪个窗口在前台不读屏幕内容被系统清理后再靠通知监听把自己拉起来不读通知原生不需要这套直接设成默认桌面就行功能底部玻璃放一排常用往下滑是全部应用连应用中心米家这类藏起来的系统都在长按移动放进文件夹隐藏卸载或者设成开机时打开用手机整理扫电视上的二维码手机上就是一样的图标网格拖动排序改名换图标加信号源控制中心信号源网络音量亮度个性化还能选成接的是的图标屏保那段航拍支持杜比视界也能换成照片时钟手机传的视频壁纸必应每日精选内置张手机扫码传的照片和视频安装先开分品牌方法写得很细然后一行命令电视在设置网络已连接的网络里是给小米准备的它待机后会关掉带上这个参数会重新打开方便以后升级不想敲命令也可以里有一份可以直接丢给的提示词或者把拷盘手动装还原三句实话开机广告是固件播的换桌面去不掉那得靠上面的禁用清单支持机型表标了和的不少装之前先查一眼自己的型号老电视内存小的电视会卡起会自动切流畅效果面板纯色去掉高光两个怎么配合用先用清掉广告服务和预装这一步才是真正把广告关掉再装当桌面国产固件适配更稳两个项目的共同点是什么都不卸载只做禁用和替换所以后悔了随时能还原四把紫微斗数排盘算法摊开源了项目地址协议代码数据技术栈它是什么市面上排盘软件一大把但排盘规则基本是黑盒同一个生辰不同排出来的盘不一样你也不知道谁对因为没人把口径写明白这个项目做的是把紫微斗数的排盘引擎按倪海厦天纪体系完整开源算法四化格局规则古籍原文全都摊在里可读可查可改作者在里写了一句话我觉得挺对算法是公开的传统智慧不应该被锁在围墙里技术上有意思的地方真太阳时校正按出生地经度算经度差均时差避免东西向出生的人差出整整一个时辰中国年夏令时判定这一条能帮不少后把盘排对闰月四种口径都实现可配置不写死某一派晚子时换日策略可切换按真太阳时判断星曜亮度档且亮度流派可切换不同排盘软件判法不一致这里做成开关而不是悄悄写死行格局规则库紫府同宫日月并明七杀朝斗古籍原文骨髓赋紫微斗数全集全书按公有领域收录另外还开源了一套样本数据集万条命盘维解读可商用只要保留来源标注想拿来微调小模型或者做检索的是个挺有意思的语料安装本地跑起来只看排盘可以跳过这一步跑测试验证排盘引擎两个要说清楚的点开源版不含后端路由排盘命盘展示合盘起盘全在浏览器里用仓库里的引擎完成不需要任何只有解读那几个接口要你自己实现断语库和商业版界面不开源仓库里的界面是一份能跑的用来把引擎跑起来把盘画出来方便你在它基础上做自己的东西不想折腾的可以直接用作者自己的线上版五一个用户名查遍全网项目地址协议语言它解决的问题同一个你可能在上都注册过也可能别人用你的注册了一堆账号的方法很直接拿一个用户名去几百个站点挨个试返回哪些站点上存在这个账号附上直达链接它是开源情报圈子里的老牌工具十一万年到现在一直在维护站点列表每周都有人提交更新典型输出安装推荐用装到独立环境里不污染系统或者直接克隆源码也行不折腾环境常用姿势直接查只查指定站点导出结果慢点查避免被限流合规提醒这条比功能重要这个工具只适合用来查自己的账号做账号关联清理隐私自查或者有书面授权的渗透测试安全评估场景拿它去扒别人骚扰人肉属于违法后果自负这不是免责声明套话是很多公开案例里真出过事的最后五个场景六个项目项目适合谁一天切八百次窗口的人用户截图不想堆桌面新项目想关掉电视广告和预装的人国产电视想换个干净桌面的人新项目想搞明白排盘规则的人做隐私自查的人开源项目最值钱的不是免费是你能看见它怎么做的排盘口径不一致截图工具偷偷上传图片电视开机先播十五秒广告这些问题只有把代码摊开才解释得清楚如果这几个里面有你用得上的去给作者点个这大概是开源世界里最便宜的付费方式了数据截至仅供参考随时会涨',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-11-15 20:00:00',
+  postMainColor: '',
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+      win.saveToLocal = {
+        set: (key, value, ttl) => {
+          if (ttl === 0) return
+          const now = Date.now()
+          const expiry = now + ttl * 86400000
+          const item = {
+            value,
+            expiry
+          }
+          localStorage.setItem(key, JSON.stringify(item))
+        },
+      
+        get: key => {
+          const itemStr = localStorage.getItem(key)
+      
+          if (!itemStr) {
+            return undefined
+          }
+          const item = JSON.parse(itemStr)
+          const now = Date.now()
+      
+          if (now > item.expiry) {
+            localStorage.removeItem(key)
+            return undefined
+          }
+          return item.value
+        }
+      }
+    
+      win.getScript = (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        script.onerror = reject
+        script.onload = script.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          script.onload = script.onreadystatechange = null
+          resolve()
+        }
+
+        Object.keys(attr).forEach(key => {
+          script.setAttribute(key, attr[key])
+        })
+
+        document.head.appendChild(script)
+      })
+    
+      win.getCSS = (url, id = false) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onerror = reject
+        link.onload = link.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          link.onload = link.onreadystatechange = null
+          resolve()
+        }
+        document.head.appendChild(link)
+      })
+    
+      win.activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#18171d')
+        }
+      }
+      win.activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f7f9fe')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          const now = new Date()
+          const hour = now.getHours()
+          const isNight = hour <= 6 || hour >= 18
+          if (t === undefined) isNight ? activateDarkMode() : activateLightMode()
+          else if (t === 'light') activateLightMode()
+          else activateDarkMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+      const detectApple = () => {
+        if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+          document.documentElement.classList.add('apple')
+        }
+      }
+      detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/home.css"><link rel="stylesheet" href="/static/essay-style.css"><meta name="generator" content="Hexo 7.3.0"></head><body data-type="anzhiyu"><div id="web_bg"></div><div id="an_music_bg"></div><div id="loading-box" onclick="document.getElementById(&quot;loading-box&quot;).classList.add(&quot;loaded&quot;)"><div class="loading-bg"><img class="loading-img nolazyload" alt="加载头像" src="https://bu.dusays.com/2026/05/07/69fc82a9b97cb.jpg"/><div class="loading-image-dot"></div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.getElementById('loading-box').classList.add("loaded");
+  },
+  initLoading: () => {
+    document.getElementById('loading-box').classList.remove("loaded")
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+setTimeout(function(){preloader.endLoading();},10000)
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.1.10/progress_bar/progress_bar.css"/><script async="async" src="https://cdn.cbd.int/pace-js@1.2.4/pace.min.js" data-pace-options="{ &quot;restartOnRequestAfter&quot;:false,&quot;eventLag&quot;:false}"></script><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><div id="nav-group"><span id="blog_name"><div class="back-home-button"><i class="anzhiyufont anzhiyu-icon-grip-vertical"></i><div class="back-menu-list-groups"><div class="back-menu-list-group"><div class="back-menu-list-title">网页</div><div class="back-menu-list"><a class="back-menu-item" href="https://www.liuxk.online/" title="博客"><img class="back-menu-item-icon" src="/img/favicon.ico" alt="博客"/><span class="back-menu-item-text">博客</span></a></div></div><div class="back-menu-list-group"><div class="back-menu-list-title">推荐壁纸</div><div class="back-menu-list"><a class="back-menu-item" target="_blank" rel="noopener" href="https://haowallpaper.com/" title="哲风壁纸"><img class="back-menu-item-icon" src="https://image.anheyu.com/favicon.ico" alt="哲风壁纸"/><span class="back-menu-item-text">哲风壁纸</span></a></div></div></div></div><a id="site-name" href="/" accesskey="h"><div class="title">Z☡z·时光</div><i class="anzhiyufont anzhiyu-icon-house-chimney"></i></a></span><div class="mask-name-container"><div id="name-container"><a id="page-name" href="javascript:anzhiyu.scrollToDest(0, 500)">PAGE_NAME</a></div></div><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 文章</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><i class="anzhiyufont anzhiyu-icon-box-archive faa-tada" style="font-size: 0.9em;"></i><span> 隧道</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><i class="anzhiyufont anzhiyu-icon-shapes faa-tada" style="font-size: 0.9em;"></i><span> 分类</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags faa-tada" style="font-size: 0.9em;"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 网站</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/link/"><i class="anzhiyufont anzhiyu-icon-link faa-tada" style="font-size: 0.9em;"></i><span> 友人帐</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/update/"><i class="anzhiyufont anzhiyu-icon-book faa-tada" style="font-size: 0.9em;"></i><span> 时间线</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/story/"><i class="anzhiyufont anzhiyu-icon-envelope faa-tada" style="font-size: 0.9em;"></i><span> 故事</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/comments/"><i class="anzhiyufont anzhiyu-icon-envelope faa-tada" style="font-size: 0.9em;"></i><span> 留言板</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 我的</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/music/"><i class="anzhiyufont anzhiyu-icon-music faa-tada" style="font-size: 0.9em;"></i><span> 音乐馆</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/album/"><i class="anzhiyufont anzhiyu-icon-images faa-tada" style="font-size: 0.9em;"></i><span> 相册集</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/air-conditioner/"><i class="anzhiyufont anzhiyu-icon-fan faa-tada" style="font-size: 0.9em;"></i><span> 小空调</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 关于</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/about/"><i class="anzhiyufont anzhiyu-icon-paper-plane faa-tada" style="font-size: 0.9em;"></i><span> 关于本人</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/essay/"><i class="anzhiyufont anzhiyu-icon-lightbulb faa-tada" style="font-size: 0.9em;"></i><span> 即刻</span></a></li><li><a class="site-page child faa-parent animated-hover" href="javascript:toRandomPost()"><i class="anzhiyufont anzhiyu-icon-shoe-prints1 faa-tada" style="font-size: 0.9em;"></i><span> 随便逛逛</span></a></li></ul></div></div></div><div id="nav-right"><div class="nav-button" id="randomPost_button"><a class="site-page" onclick="toRandomPost()" title="随机前往一个文章" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-dice"></i></a></div><div class="nav-button" id="search-button"><a class="site-page social-icon search" href="javascript:void(0);" title="搜索🔍" accesskey="s"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span> 搜索</span></a></div><input id="center-console" type="checkbox"/><label class="widget" for="center-console" title="中控台" onclick="anzhiyu.switchConsole();"><i class="left"></i><i class="widget center"></i><i class="widget right"></i></label><div id="console"><div class="console-card-group-reward"><ul class="reward-all console-card"><li class="reward-item"><a href="/img/wxzf.jpg" target="_blank"><img class="post-qr-code-img" alt="微信" src="/img/wxzf.jpg"/></a><div class="post-qr-code-desc">微信</div></li><li class="reward-item"><a href="/img/zfbzf.jpg" target="_blank"><img class="post-qr-code-img" alt="支付宝" src="/img/zfbzf.jpg"/></a><div class="post-qr-code-desc">支付宝</div></li></ul></div><div class="console-card-group"><div class="console-card-group-left"><div class="console-card" id="card-newest-comments"><div class="card-content"><div class="author-content-item-tips">互动</div><span class="author-content-item-title"> 最新评论</span></div><div class="aside-list"><span>正在加载中...</span></div></div></div><div class="console-card-group-right"><div class="console-card tags"><div class="card-content"><div class="author-content-item-tips">兴趣点</div><span class="author-content-item-title">寻找你感兴趣的领域</span><div class="card-tags"><div class="item-headline"></div><div class="card-tag-cloud"><a href="/tags/3D%E6%89%8B%E5%8A%BF%E7%B2%92%E5%AD%90%E5%9B%BE%E5%BD%A2/" style="font-size: 1.05rem;">3D手势粒子图形<sup>1</sup></a><a href="/tags/MBTI/" style="font-size: 1.05rem;">MBTI<sup>1</sup></a><a href="/tags/Markdown/" style="font-size: 1.05rem;">Markdown<sup>1</sup></a><a href="/tags/Windows/" style="font-size: 1.05rem;">Windows<sup>1</sup></a><a href="/tags/js%E5%90%8C%E6%AD%A5%E4%B8%8E%E5%BC%82%E6%AD%A5%E4%BB%BB%E5%8A%A1/" style="font-size: 1.05rem;">js同步与异步任务<sup>1</sup></a><a href="/tags/this%E7%94%A8%E6%B3%95/" style="font-size: 1.05rem;">this用法<sup>1</sup></a><a href="/tags/%E4%BA%BA%E6%A0%BC%E6%B5%8B%E8%AF%95/" style="font-size: 1.05rem;">人格测试<sup>1</sup></a><a href="/tags/%E5%A4%96%E6%8C%82%E6%A0%87%E7%AD%BE/" style="font-size: 1.05rem;">外挂标签<sup>1</sup></a><a href="/tags/%E5%BC%80%E6%BA%90/" style="font-size: 1.05rem;">开源<sup>1</sup></a><a href="/tags/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/" style="font-size: 1.05rem;">效率工具<sup>1</sup></a><a href="/tags/%E6%AF%8F%E6%97%A5%E5%9B%BD%E9%99%85%E6%96%B0%E9%97%BB/" style="font-size: 1.05rem;">每日国际新闻<sup>1</sup></a><a href="/tags/%E7%94%B5%E8%84%91%E5%BF%85%E8%A3%85%E8%BD%AF%E4%BB%B6/" style="font-size: 1.05rem;">电脑必装软件<sup>1</sup></a><a href="/tags/%E8%B6%85%E6%B8%85%E5%A3%81%E7%BA%B8/" style="font-size: 1.05rem;">超清壁纸<sup>1</sup></a><a href="/tags/%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90/" style="font-size: 1.05rem;">软件推荐<sup>1</sup></a><a href="/tags/%E9%9A%BE%E9%A2%98%E4%B9%8B%E4%BB%8A%E6%99%9A%E5%90%83%E4%BB%80%E4%B9%88/" style="font-size: 1.05rem;">难题之今晚吃什么<sup>1</sup></a><a href="/tags/%E9%9C%80%E8%A6%81%E5%AF%86%E7%A0%81%E8%BF%9B%E5%85%A5/" style="font-size: 1.05rem;">需要密码进入<sup>1</sup></a><a href="/tags/%E9%A3%9F%E8%B0%B1/" style="font-size: 1.05rem;">食谱<sup>1</sup></a></div></div><hr/></div></div><div class="console-card history"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-box-archiv"></i><span>文章</span></div><div class="card-archives"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-archive"></i><span>归档</span></div><ul class="card-archive-list"><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/11/"><span class="card-archive-list-date">十一月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/08/"><span class="card-archive-list-date">八月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/01/"><span class="card-archive-list-date">一月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">3</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2025/09/"><span class="card-archive-list-date">九月 2025</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2025/07/"><span class="card-archive-list-date">七月 2025</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">5</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2025/06/"><span class="card-archive-list-date">六月 2025</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li></ul></div><hr/></div></div></div><div class="button-group"><div class="console-btn-item"><a class="darkmode_switchbutton" title="显示模式切换" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-moon"></i></a></div><div class="console-btn-item" id="consoleHideAside" onclick="anzhiyu.hideAsideBtn()" title="边栏显示控制"><a class="asideSwitch"><i class="anzhiyufont anzhiyu-icon-arrows-left-right"></i></a></div><div class="console-btn-item on" id="consoleCommentBarrage" onclick="anzhiyu.switchCommentBarrage()" title="热评开关"><a class="commentBarrage"><i class="anzhiyufont anzhiyu-icon-message"></i></a></div><div class="console-btn-item" id="consoleMusic" onclick="anzhiyu.musicToggle()" title="音乐开关"><a class="music-switch"><i class="anzhiyufont anzhiyu-icon-music"></i></a></div></div><div class="console-mask" onclick="anzhiyu.hideConsole()" href="javascript:void(0);"></div></div><div class="nav-button" id="nav-totop"><a class="totopbtn" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i><span id="percent" onclick="anzhiyu.scrollToDest(0,500)">0</span></a></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);" title="切换"><i class="anzhiyufont anzhiyu-icon-bars"></i></a></div></div></div></nav><div id="post-info"><div id="post-firstinfo"><div class="meta-firstline"><a class="post-meta-original">原创</a><span class="post-meta-categories"><span class="post-meta-separator"></span><i class="anzhiyufont anzhiyu-icon-inbox post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E5%88%86%E4%BA%AB/" itemprop="url">分享</a></span><span class="article-meta tags"><a class="article-meta__tags" href="/tags/%E5%BC%80%E6%BA%90/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>开源</span></a><a class="article-meta__tags" href="/tags/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>效率工具</span></a><a class="article-meta__tags" href="/tags/Windows/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>Windows</span></a><a class="article-meta__tags" href="/tags/%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>软件推荐</span></a></span></div></div><h1 class="post-title" itemprop="name headline">最近总结的一些好用的开源项目</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="anzhiyufont anzhiyu-icon-calendar-days post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" itemprop="dateCreated datePublished" datetime="2026-11-15T12:00:00.000Z" title="发表于 2026-11-15 20:00:00">2026-11-15</time><span class="post-meta-separator"></span><i class="anzhiyufont anzhiyu-icon-history post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" itemprop="dateCreated datePublished" datetime="2026-11-15T12:00:00.000Z" title="更新于 2026-11-15 20:00:00">2026-11-15</time></span></div><div class="meta-secondline"><span class="post-meta-separator"></span><span class="post-meta-wordcount"><i class="anzhiyufont anzhiyu-icon-file-word post-meta-icon" title="文章字数"></i><span class="post-meta-label" title="文章字数">字数总计:</span><span class="word-count" title="文章字数">4k</span><span class="post-meta-separator"></span><i class="anzhiyufont anzhiyu-icon-clock post-meta-icon" title="阅读时长"></i><span class="post-meta-label" title="阅读时长">阅读时长:</span><span>13分钟</span></span><span class="post-meta-separator"></span><span class="post-meta-pv-cv" id="" data-flag-title="最近总结的一些好用的开源项目"><i class="anzhiyufont anzhiyu-icon-fw-eye post-meta-icon"></i><span class="post-meta-label" title="阅读量">阅读量:</span><span id="busuanzi_value_page_pv"><i class="anzhiyufont anzhiyu-icon-spinner anzhiyu-spin"></i></span></span><span class="post-meta-separator">       </span><span class="post-meta-position" title="作者IP属地为北京"><i class="anzhiyufont anzhiyu-icon-location-dot"></i>北京</span></div></div></div><section class="main-hero-waves-area waves-area"><svg class="waves-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M -160 44 c 30 0 58 -18 88 -18 s 58 18 88 18 s 58 -18 88 -18 s 58 18 88 18 v 44 h -352 Z"></path></defs><g class="parallax"><use href="#gentle-wave" x="48" y="0"></use><use href="#gentle-wave" x="48" y="3"></use><use href="#gentle-wave" x="48" y="5"></use><use href="#gentle-wave" x="48" y="7"></use></g></svg></section><div id="post-top-cover"><img class="nolazyload" id="post-top-bg" src="https://bu.dusays.com/2026/11/15/6af9b06e0cabc.webp"></div></header><main id="blog-container"><div class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container" itemscope itemtype="http://www.liuxk.online/2026/11/15/2026-11-14-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/"><header><a class="post-meta-categories" href="/categories/%E5%88%86%E4%BA%AB/" itemprop="url">分享</a><a href="/tags/%E5%BC%80%E6%BA%90/" tabindex="-1" itemprop="url">开源</a><a href="/tags/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/" tabindex="-1" itemprop="url">效率工具</a><a href="/tags/Windows/" tabindex="-1" itemprop="url">Windows</a><a href="/tags/%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90/" tabindex="-1" itemprop="url">软件推荐</a><h1 id="CrawlerTitle" itemprop="name headline">最近总结的一些好用的开源项目</h1><span itemprop="author" itemscope itemtype="http://schema.org/Person">liuxk</span><time itemprop="dateCreated datePublished" datetime="2026-11-15T12:00:00.000Z" title="发表于 2026-11-15 20:00:00">2026-11-15</time><time itemprop="dateCreated datePublished" datetime="2026-11-15T12:00:00.000Z" title="更新于 2026-11-15 20:00:00">2026-11-15</time></header><p>最近把手上在用的开源工具重新盘了一遍。</p>
+<p>筛的标准只有一条：<strong>装完之后，我第二天还会打开它</strong>。点开截图好看、实际用两次就吃灰的项目太多了，这一轮全砍掉。</p>
+<p>最后剩下 5 组，一共 6 个项目——电视那一节是两个工具打配合。从桌面到电视，从工作到玄学，跨度有点大，但每一个都是我自己在用的。</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="一、fly-island：把-iPhone-的「灵动岛」搬到-Windows-桌面"><a href="#一、fly-island：把-iPhone-的「灵动岛」搬到-Windows-桌面" class="headerlink" title="一、fly-island：把 iPhone 的「灵动岛」搬到 Windows 桌面"></a>一、fly-island：把 iPhone 的「灵动岛」搬到 Windows 桌面</h2><blockquote>
+<p>项目地址：<a target="_blank" rel="noopener" href="https://github.com/flyl1u/fly-island">https://github.com/flyl1u/fly-island</a><br>Star：596 ｜ 协议：GPL-3.0 ｜ 平台：Windows 10 &#x2F; 11</p>
+</blockquote>
+<h3 id="它解决的问题"><a href="#它解决的问题" class="headerlink" title="它解决的问题"></a>它解决的问题</h3><p>写代码的时候最烦的不是难 bug，是<strong>切窗口</strong>。</p>
+<p>Todo 在一个软件里，音乐在另一个，要翻译还得开网页，代码复制粘贴来回跳，中途再来条微信消息——一上午过去，正事没干几行。</p>
+<p>fly-island 把这些东西全塞进屏幕顶部一条可折叠的小胶囊里：需要的时候展开，用完收起。作者管这叫「灵动岛」，我觉得更像<strong>桌面版的仪表盘</strong>。</p>
+<p align="center">
+  <img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2026/11/15/6af9b06ec06b2.png" alt="fly-island 功能演示：微信消息弹到岛上、AI 权限审批、额度环、文件中转" width="100%">
+</p>
+
+<h3 id="核心能力"><a href="#核心能力" class="headerlink" title="核心能力"></a>核心能力</h3><ul>
+<li><strong>微信 &#x2F; QQ &#x2F; 邮箱消息直接弹到岛上</strong>，一条一张卡片，显示谁发的、说了什么，不用切过去看。微信免打扰的会话只在有人 @ 你 时才提示。</li>
+<li><strong>AI Agent 状态灯</strong>：Claude Code、Codex 跑到哪一步、要不要你批准改文件，直接在岛上点「允许 &#x2F; 拒绝」。</li>
+<li><strong>同步歌词</strong>：收起的岛上只显示当前那句，播到哪算哪。</li>
+<li><strong>文件中转</strong>：文件拖到岛上暂存，切完窗口再拖出去（只记路径，不复制，不占空间）。</li>
+<li><strong>图文剪贴板、快捷翻译、待办 &#x2F; 笔记 &#x2F; 日历</strong>。</li>
+</ul>
+<p>技术上用 Tauri 2 + React 19 + Rust，安装包不大，运行时内存占用也控制得不错。</p>
+<h3 id="安装"><a href="#安装" class="headerlink" title="安装"></a>安装</h3><ol>
+<li>打开 <a target="_blank" rel="noopener" href="https://github.com/flyl1u/fly-island/releases/latest">Releases</a>，下载 <code>fly-island_x.x.x_x64-setup.exe</code> 安装。</li>
+<li>不放心可以先开<a target="_blank" rel="noopener" href="https://island.flyliu.org/">在线预览</a>，是真实界面 + 演示数据，不用装。</li>
+<li>装完按这几步配置才有完整体验：</li>
+</ol>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">设置 → 消息      ：开启微信 / QQ 提醒</span><br><span class="line">                  QQ 需要给它「通知访问权限」，且 QQ 本身开着系统通知</span><br><span class="line">                  微信需要电脑版保持登录并开启任务栏提醒</span><br><span class="line">设置 → 邮箱      ：填 IMAP 授权码（不是登录密码），支持 QQ / 163 / 126</span><br><span class="line">设置 → 接入 AI   ：安装 Codex / Claude Code 钩子后，重启对应工具生效</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>隐私方面做得比较克制：密钥存 Windows 凭据管理器，邮件只同步邮件头、正文按需读、不改变已读状态，QQ 通知只留内存不落盘。</p>
+</blockquote>
+<hr>
+<h2 id="二、Tendedero：截图和剪贴板，全挂到屏幕顶上晒着"><a href="#二、Tendedero：截图和剪贴板，全挂到屏幕顶上晒着" class="headerlink" title="二、Tendedero：截图和剪贴板，全挂到屏幕顶上晒着"></a>二、Tendedero：截图和剪贴板，全挂到屏幕顶上晒着</h2><blockquote>
+<p>项目地址：<a target="_blank" rel="noopener" href="https://github.com/alejandrobujan/tendedero">https://github.com/alejandrobujan/tendedero</a><br>Star：新项目（Trendshift 日榜 &#x2F; 周榜双榜）｜ 协议：代码 MIT ｜ 平台：macOS 14+</p>
+</blockquote>
+<!-- <p align="center">
+  <img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://opengraph.githubassets.com/1/alejandrobujan/tendedero" alt="Tendedero 仓库" width="100%">
+</p> -->
+
+<h3 id="它解决的问题-1"><a href="#它解决的问题-1" class="headerlink" title="它解决的问题"></a>它解决的问题</h3><p>先讲个我自己的毛病：桌面上长期堆着几十张截图，全都是「等一下要用」的，结果一张都没用上，后来连哪张是哪张都认不出。</p>
+<p><strong>Tendedero 这个词是西班牙语的「晾衣绳」。</strong> 它做的事跟名字一样朴素——每张截图、每次复制，都挂到屏幕顶部的一根细线上，像晾衣服一样晾着。鼠标移到菜单栏中间，线就滑下来；移开，它自己收回去。</p>
+<p align="center">
+  <img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2026/11/15/6af9b07265d28.png" alt="Tendedero 效果：一张便签和两张截图挂在菜单栏下方的一条细线上" width="100%">
+</p>
+
+<h3 id="核心能力-1"><a href="#核心能力-1" class="headerlink" title="核心能力"></a>核心能力</h3><ul>
+<li><strong>截图不再落桌面</strong>。首次启动它会问你要不要接管系统截图：接管之后，右下角的浮动缩略图关掉、不再自动存桌面，截完<strong>立刻挂到线上</strong>。退出应用时原设置自动恢复。</li>
+<li><strong>录屏也能挂</strong>，缩略图上带播放键，长按可以直接裁剪。</li>
+<li><strong>复制的文字也挂上去</strong>：一段文字变成一张便签（长得像从备忘录里撕下来的纸），Markdown 会渲染，代码保持原样；复制的链接挂成链接卡；复制的图片照样挂。</li>
+<li><strong>密码框、密码管理器标记的私密内容、通用剪贴板（跨设备复制）都不会被挂上去。</strong></li>
+<li><strong>搜索线上的一切</strong>：<kbd>⌃</kbd><kbd>⌥</kbd><kbd>F</kbd>，用<strong>本机 OCR</strong> 读截图里的字，便签和链接的内容也一起搜。</li>
+</ul>
+<h3 id="这套手势是我见过最顺的"><a href="#这套手势是我见过最顺的" class="headerlink" title="这套手势是我见过最顺的"></a>这套手势是我见过最顺的</h3><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>点一下</td>
+<td>复制（便签复制出来还带着格式）</td>
+</tr>
+<tr>
+<td>长按</td>
+<td>打开标注；便签则进入编辑</td>
+</tr>
+<tr>
+<td>拖进应用</td>
+<td>发送一份副本，原图<strong>仍然留在线上</strong></td>
+</tr>
+<tr>
+<td>拖到文件夹</td>
+<td>存进去，从线上离开</td>
+</tr>
+<tr>
+<td>右键 → 图钉</td>
+<td>钉住，之后新截图<strong>不会把它挤走</strong></td>
+</tr>
+<tr>
+<td>拖到废纸篓 &#x2F; 点叉</td>
+<td>丢掉；<kbd>⌘</kbd><kbd>Z</kbd> 能反悔</td>
+</tr>
+<tr>
+<td>Shift + 点击</td>
+<td>多选，一次复制 &#x2F; 删除 &#x2F; 拖走</td>
+</tr>
+</tbody></table>
+<p>Finder 里右键图片 → <strong>Hang on Tendedero</strong>，也能直接挂上去。</p>
+<p>更难得的是它的克制：<strong>5.1 MB、无账号、无网络、无统计</strong>，OCR 全在本机跑，13 种语言（含简体中文）。</p>
+<h3 id="安装-1"><a href="#安装-1" class="headerlink" title="安装"></a>安装</h3><p>Homebrew 一行：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">brew install tendedero</span><br></pre></td></tr></table></figure>
+
+<p>或者从 <a target="_blank" rel="noopener" href="https://github.com/alejandrobujan/tendedero/releases/latest">Releases</a> 下载 DMG，拖进「应用程序」。应用已做 Developer ID 签名并通过 Apple 公证，打开不会弹「无法验证开发者」。</p>
+<p>想自己编译：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> https://github.com/alejandrobujan/tendedero.git</span><br><span class="line"><span class="built_in">cd</span> tendedero</span><br><span class="line">scripts/build-app.sh</span><br><span class="line">open build/Tendedero.app</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>⚠️ 三个要注意的：</p>
+<ol>
+<li><strong>只有 macOS（14 Sonoma 起），Windows 没有。</strong> 它的核心玩法就是贴着菜单栏顶部，换平台要重做交互。</li>
+<li>官网 <a target="_blank" rel="noopener" href="https://tendedero.app/?lang=en">tendedero.app</a> 提供了<strong>浏览器在线试玩</strong>，不用装就能看手感，值得先点一下再决定要不要装。</li>
+<li>代码是 MIT，但<strong>名字和图标不在授权范围内</strong>，拿来二次开发的话要自己起个名字。</li>
+</ol>
+</blockquote>
+<hr>
+<h2 id="三、给电视「去广告-换桌面」：两个项目打配合"><a href="#三、给电视「去广告-换桌面」：两个项目打配合" class="headerlink" title="三、给电视「去广告 + 换桌面」：两个项目打配合"></a>三、给电视「去广告 + 换桌面」：两个项目打配合</h2><p>智能电视有两个顽疾，其实是两件事：</p>
+<ol>
+<li><strong>开机广告、首页推荐流、一堆用不上的预装</strong>，还偷偷把使用数据传回去；</li>
+<li><strong>桌面被厂商锁死</strong>，想换个干净的？不让你换。</li>
+</ol>
+<p>下面这两个项目一人管一半。</p>
+<h3 id="3-1-CleanYourTV-——-把广告服务和预装「关掉」"><a href="#3-1-CleanYourTV-——-把广告服务和预装「关掉」" class="headerlink" title="3.1 CleanYourTV —— 把广告服务和预装「关掉」"></a>3.1 CleanYourTV —— 把广告服务和预装「关掉」</h3><blockquote>
+<p>项目地址：<a target="_blank" rel="noopener" href="https://github.com/Gathin23/cleanyourtv">https://github.com/Gathin23/cleanyourtv</a><br>Star：46,000+（2026 年 10 月 GitHub 周榜第一）｜ 协议：MIT ｜ 平台：Android TV &#x2F; Google TV</p>
+</blockquote>
+<p>先说清楚它<strong>不是个 App</strong>，而是一套「去广告清单 + 一组工具 + 一个 572 KB 小桌面」的仓库。</p>
+<p>原理很朴素：Android 电视和 Android 手机一样有调试桥（ADB）。打开 ADB 之后，用 <code>pm disable-user</code> 把厂商的遥测、广告服务、内容推荐行和预装包<strong>禁用</strong>掉——注意是禁用，不是卸载，所以一条命令就能完整还原。</p>
+<p align="center">
+  <img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2026/11/15/6af9b3304af89.jpg" alt="改造前：Google TV 原厂首页带赞助广告；改造后：CleanYourTV 桌面" width="100%">
+</p>
+
+<p>它真正厉害的地方不是代码，是<strong>清单</strong>：472 个机型、129 个品牌、31 种语言，全是网友一台一台试出来的。配套的启动器只有 <strong>572 KB</strong>，纯 Java，为 1 GB 内存的电视优化，没有后台服务、没有联网权限。</p>
+<p>这个项目今年 10 月出过圈：作者发了一条给父母家电视做改造的前后对比，860 万浏览；两周内 4.6 万 Star、GitHub 周榜第一，534 家媒体报道。</p>
+<p><strong>安装（大约 15 分钟）</strong></p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">1. 电视：设置 → 设备偏好设置 → 关于 → 连按「版本号」7 次</span><br><span class="line">        → 返回 → 开发者选项 → 打开「USB 调试」</span><br><span class="line">        （如果有「网络调试 / ADB 调试」也一起打开），电视保持开机</span><br><span class="line">2. 电脑：git clone https://github.com/Gathin23/cleanyourtv</span><br><span class="line">        用 Claude Code / Codex / Gemini CLI 打开这个目录</span><br><span class="line">3. 把仓库里的 PROMPT.md 粘给助手，填上你的电视型号，跟着勾选清单走</span><br></pre></td></tr></table></figure>
+
+<p>必须 <code>git clone</code>：助手要复用仓库里的 <code>tools/disable.sh</code> 和 <code>launcher/build-and-install.sh</code>，备份、桌面守护、还原记录都在里面。</p>
+<p>不想用 AI 也能手动跑，README 里有完整命令：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">pip install -r tools/requirements.txt</span><br><span class="line"><span class="built_in">export</span> TV_HOST=192.168.1.50</span><br><span class="line">tools/disable.sh examples/xiaomi-mi-tv-4a/debloat.txt    <span class="comment"># 应用清单</span></span><br><span class="line">tools/restore.sh examples/xiaomi-mi-tv-4a/debloat.txt    <span class="comment"># 一键还原</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>⚠️ 边界要说清楚：</p>
+<ul>
+<li><strong>Fire TV 只能做「去广告」那一半</strong>，Fire OS 不让第三方接手桌面。</li>
+<li><strong>三星 Tizen、LG webOS、Roku、Vizio、海信 VIDAA 不支持</strong>（没有 ADB），官方给了这几个平台关追踪的替代方案。</li>
+<li>少数国行 TCL 拒绝安装任何第三方桌面。</li>
+<li>全局开关里把 <strong>USB 调试关掉</strong>再离开，网络 ADB 是明文端口，属于安全风险。</li>
+</ul>
+</blockquote>
+<h3 id="3-2-Aerial-——-国产电视能用的干净桌面"><a href="#3-2-Aerial-——-国产电视能用的干净桌面" class="headerlink" title="3.2 Aerial —— 国产电视能用的干净桌面"></a>3.2 Aerial —— 国产电视能用的干净桌面</h3><blockquote>
+<p>项目地址：<a target="_blank" rel="noopener" href="https://github.com/pengchujin/aerial-tv">https://github.com/pengchujin/aerial-tv</a><br>Star：新项目（国产电视圈口碑项目）｜ 协议：MIT ｜ 平台：Android TV 5.0+，另有 Lite 版支持 4.x</p>
+</blockquote>
+<p>CleanYourTV 的启动器在原生 Android TV 上很顺，但<strong>国产电视固件经常不让你换桌面</strong>：设了默认桌面，待机醒来又蹦回自带的，甚至直接把第三方 App 清掉。</p>
+<p>Aerial 就是专治这个的——一个参照 Apple TV 做的桌面，把小米、TCL、雷鸟、创维、海信、索尼、极米这些国产固件的坑基本都踩过一遍。</p>
+<p align="center">
+  <img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2026/11/15/6af9b06f4bf2c.jpg" alt="原厂桌面：满屏剧集推荐、会员和限免角标" width="49%">
+  <img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2026/11/15/6af9b06f5a0ad.jpg" alt="Aerial 首页：玻璃 Dock + 极简桌面" width="49%">
+  <br>
+  <sub>左：原厂桌面　右：换上 Aerial 之后</sub>
+</p>
+
+<p><strong>它怎么抢回桌面</strong>：用一个无障碍服务盯着前台窗口，原桌面一出现就切回来（只看哪个窗口在前台，<strong>不读屏幕内容</strong>）；被系统清理后再靠通知监听把自己拉起来（<strong>不读通知</strong>）。原生 Android TV 不需要这套，直接设成默认桌面就行。</p>
+<p><strong>功能</strong></p>
+<ul>
+<li><strong>底部玻璃 Dock</strong> 放一排常用 App，往下滑是全部应用（连「应用中心」「米家」这类藏起来的系统 App 都在）。</li>
+<li><strong>长按 OK</strong>：移动、放进文件夹、隐藏、卸载，或者设成「开机时打开」。</li>
+<li><strong>用手机整理</strong>：扫电视上的二维码，手机上就是一样的图标网格，拖动排序、改名、换图标、加 HDMI 信号源。</li>
+<li><strong>控制中心</strong>：信号源、网络、音量、亮度、个性化；HDMI 还能选成接的是 Apple TV &#x2F; PS &#x2F; Switch &#x2F; Xbox 的图标。</li>
+<li><strong>屏保</strong>：Apple TV 那 114 段航拍，支持 4K &#x2F; 杜比视界；也能换成照片、时钟、手机传的视频。</li>
+<li><strong>壁纸</strong>：必应每日精选、内置 14 张、手机扫码传的照片和视频。</li>
+</ul>
+<p><strong>安装</strong></p>
+<p>先开 ADB（分品牌方法 README 写得很细），然后一行命令：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">curl -fsSL https://aerial.qust.me/install.sh | KEEP_ADB=1 TV=192.168.1.20 bash</span><br></pre></td></tr></table></figure>
+
+<p>电视 IP 在「设置 → 网络 → 已连接的网络」里。<code>KEEP_ADB=1</code> 是给小米准备的——它待机后会关掉 ADB，带上这个参数 Aerial 会重新打开，方便以后升级。</p>
+<p>不想敲命令也可以：README 里有一份可以直接丢给 AI Agent 的提示词，或者把 APK 拷 U 盘手动装。</p>
+<p>还原：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">curl -fsSL https://aerial.qust.me/install.sh | TV=192.168.1.20 bash -s restore</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>⚠️ 三句实话：</p>
+<ol>
+<li><strong>开机广告是固件播的，换桌面去不掉</strong>——那得靠上面 CleanYourTV 的禁用清单。</li>
+<li>支持机型表标了 ⚠️ 和 ❌ 的不少，装之前先查一眼自己的型号。</li>
+<li>老电视 &#x2F; 内存小的电视会卡，1.48 起会自动切「流畅」效果（面板纯色、去掉高光）。</li>
+</ol>
+</blockquote>
+<h3 id="两个怎么配合用"><a href="#两个怎么配合用" class="headerlink" title="两个怎么配合用"></a>两个怎么配合用</h3><p><strong>先用 CleanYourTV 清掉广告服务和预装</strong>（这一步才是真正把广告关掉），<strong>再装 Aerial 当桌面</strong>（国产固件适配更稳）。</p>
+<p>两个项目的共同点是<strong>什么都不卸载</strong>——只做禁用和替换，所以后悔了随时能还原。</p>
+<hr>
+<h2 id="四、ziwei-doushu：把紫微斗数排盘算法摊开源了"><a href="#四、ziwei-doushu：把紫微斗数排盘算法摊开源了" class="headerlink" title="四、ziwei-doushu：把紫微斗数排盘算法摊开源了"></a>四、ziwei-doushu：把紫微斗数排盘算法摊开源了</h2><blockquote>
+<p>项目地址：<a target="_blank" rel="noopener" href="https://github.com/Renhuai123/ziwei-doushu">https://github.com/Renhuai123/ziwei-doushu</a><br>Star：18,009 ｜ 协议：代码 MIT &#x2F; 数据 CC BY 4.0 ｜ 技术栈：TypeScript &#x2F; Next.js</p>
+</blockquote>
+<!-- <p align="center">
+  <img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://opengraph.githubassets.com/1/Renhuai123/ziwei-doushu" alt="ziwei-doushu 仓库" width="100%">
+</p> -->
+
+<h3 id="它是什么"><a href="#它是什么" class="headerlink" title="它是什么"></a>它是什么</h3><p>市面上排盘软件一大把，但<strong>排盘规则基本是黑盒</strong>——同一个生辰，不同 App 排出来的盘不一样，你也不知道谁对，因为没人把口径写明白。</p>
+<p>这个项目做的是把紫微斗数的排盘引擎<strong>按倪海厦《天纪》体系完整开源</strong>：算法、四化、格局规则、古籍原文，全都摊在 <code>lib/ziwei/</code> 里，可读、可查、可改。</p>
+<p>作者在 README 里写了一句话，我觉得挺对：</p>
+<blockquote>
+<p><strong>算法是公开的传统智慧，不应该被锁在围墙里。</strong></p>
+</blockquote>
+<p align="center">
+  <img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2026/11/15/6af9b06e63a14.png" alt="倪海厦《天纪·紫微斗数》一图看全" width="100%">
+</p>
+
+<h3 id="技术上有意思的地方"><a href="#技术上有意思的地方" class="headerlink" title="技术上有意思的地方"></a>技术上有意思的地方</h3><ul>
+<li><strong>真太阳时校正</strong>：按出生地经度算经度差 + 均时差，避免东西向出生的人差出整整一个时辰。</li>
+<li><strong>中国 1986–1991 年夏令时</strong>判定——这一条能帮不少 80 后把盘排对。</li>
+<li><strong>闰月四种口径</strong>都实现，可配置，不写死某一派。</li>
+<li><strong>晚子时换日</strong>策略可切换，按真太阳时判断。</li>
+<li><strong>星曜亮度 7 档</strong>，且<strong>亮度流派可切换</strong>——不同排盘软件判法不一致，这里做成开关而不是悄悄写死。</li>
+<li><strong>1100+ 行格局规则库</strong>：紫府同宫、日月并明、七杀朝斗……</li>
+<li>古籍原文（骨髓赋、紫微斗数全集、全书）按公有领域收录。</li>
+</ul>
+<p>另外还开源了一套<strong>样本数据集</strong>：51.8 万条命盘 + 13 维解读，可商用，只要保留来源标注。想拿来微调小模型或者做 RAG 检索的，是个挺有意思的语料。</p>
+<h3 id="安装-本地跑起来"><a href="#安装-本地跑起来" class="headerlink" title="安装 &#x2F; 本地跑起来"></a>安装 &#x2F; 本地跑起来</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> https://github.com/Renhuai123/ziwei-doushu.git</span><br><span class="line"><span class="built_in">cd</span> ziwei-doushu</span><br><span class="line"></span><br><span class="line">npm install</span><br><span class="line"></span><br><span class="line"><span class="comment"># 只看排盘可以跳过这一步</span></span><br><span class="line"><span class="built_in">cp</span> .env.example .env.local</span><br><span class="line"></span><br><span class="line">npm run dev</span><br></pre></td></tr></table></figure>
+
+<p>跑测试验证排盘引擎：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">npm run typecheck</span><br><span class="line">npm <span class="built_in">test</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>两个要说清楚的点：</p>
+<ol>
+<li><strong>开源版不含后端 API 路由</strong>。排盘、命盘展示、合盘起盘全在浏览器里用仓库里的引擎完成，<strong>不需要任何 API Key</strong>；只有 AI 解读那几个接口要你自己实现。</li>
+<li><strong>断语库和商业版界面不开源</strong>。仓库里的界面是一份能跑的 Demo，用来把引擎跑起来、把盘画出来，方便你在它基础上做自己的东西。不想折腾的可以直接用作者自己的线上版 <a target="_blank" rel="noopener" href="https://ouranic.cn/?from=gh-readme">ouranic.cn</a>。</li>
+</ol>
+</blockquote>
+<hr>
+<h2 id="五、Sherlock：一个用户名，查遍全网"><a href="#五、Sherlock：一个用户名，查遍全网" class="headerlink" title="五、Sherlock：一个用户名，查遍全网"></a>五、Sherlock：一个用户名，查遍全网</h2><blockquote>
+<p>项目地址：<a target="_blank" rel="noopener" href="https://github.com/sherlock-project/sherlock">https://github.com/sherlock-project/sherlock</a><br>Star：111,279 ｜ 协议：MIT ｜ 语言：Python</p>
+</blockquote>
+<p align="center">
+  <img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2026/11/15/6af9b06ebd792.png" alt="Sherlock 仓库" width="100%">
+</p>
+
+<h3 id="它解决的问题-2"><a href="#它解决的问题-2" class="headerlink" title="它解决的问题"></a>它解决的问题</h3><p>同一个 ID，你可能在 GitHub、Reddit、Instagram、Steam、Pinterest 上都注册过——也可能别人用你的 ID 注册了一堆账号。</p>
+<p>Sherlock 的方法很直接：拿一个用户名，去几百个站点挨个试，返回<strong>哪些站点上存在这个账号</strong>，附上直达链接。</p>
+<p>它是 OSINT（开源情报）圈子里的老牌工具，十一万 Star，2018 年到现在一直在维护，站点列表每周都有人提交更新。</p>
+<h3 id="典型输出"><a href="#典型输出" class="headerlink" title="典型输出"></a>典型输出</h3><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">$ sherlock johndoe</span><br><span class="line"></span><br><span class="line">[*] Checking username johndoe on:</span><br><span class="line">[+] GitHub: https://www.github.com/johndoe</span><br><span class="line">[+] Reddit: https://www.reddit.com/user/johndoe</span><br><span class="line">[+] Steam:  https://steamcommunity.com/id/johndoe</span><br><span class="line">[+] Docker Hub: https://hub.docker.com/u/johndoe</span><br><span class="line">[+] PyPI:   https://pypi.org/user/johndoe</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
+
+<h3 id="安装-2"><a href="#安装-2" class="headerlink" title="安装"></a>安装</h3><p>推荐用 pipx，装到独立环境里不污染系统 Python：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pipx install sherlock-project</span><br></pre></td></tr></table></figure>
+
+<p>或者直接克隆源码：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> https://github.com/sherlock-project/sherlock.git</span><br><span class="line"><span class="built_in">cd</span> sherlock</span><br><span class="line">pip install -r requirements.txt</span><br></pre></td></tr></table></figure>
+
+<p>Docker 也行，不折腾环境：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">docker run --<span class="built_in">rm</span> -it sherlock/sherlock sherlock johndoe</span><br></pre></td></tr></table></figure>
+
+<h3 id="常用姿势"><a href="#常用姿势" class="headerlink" title="常用姿势"></a>常用姿势</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 直接查</span></span><br><span class="line">sherlock johndoe</span><br><span class="line"></span><br><span class="line"><span class="comment"># 只查指定站点</span></span><br><span class="line">sherlock johndoe --site GitHub --site Reddit --site Steam</span><br><span class="line"></span><br><span class="line"><span class="comment"># 导出结果</span></span><br><span class="line">sherlock johndoe --csv --output result.csv</span><br><span class="line"></span><br><span class="line"><span class="comment"># 慢点查，避免被限流</span></span><br><span class="line">sherlock johndoe --<span class="built_in">timeout</span> 30</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>⚠️ <strong>合规提醒，这条比功能重要</strong>：<br>这个工具只适合用来查<strong>自己的账号</strong>（做账号关联清理、隐私自查），或者<strong>有书面授权的</strong>渗透测试、安全评估、CTF 场景。<br>拿它去扒别人、骚扰、人肉，属于违法，后果自负——这不是免责声明套话，是很多公开案例里真出过事的。</p>
+</blockquote>
+<hr>
+<h2 id="最后"><a href="#最后" class="headerlink" title="最后"></a>最后</h2><p>五个场景，六个项目：</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>适合谁</th>
+<th>Star</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a target="_blank" rel="noopener" href="https://github.com/flyl1u/fly-island">fly-island</a></td>
+<td>一天切八百次窗口的人</td>
+<td>596</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="https://github.com/alejandrobujan/tendedero">Tendedero</a></td>
+<td>macOS 用户，截图不想堆桌面</td>
+<td>新项目</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="https://github.com/Gathin23/cleanyourtv">CleanYourTV</a></td>
+<td>想关掉电视广告和预装的人</td>
+<td>46,000+</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="https://github.com/pengchujin/aerial-tv">Aerial</a></td>
+<td>国产电视想换个干净桌面的人</td>
+<td>新项目</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="https://github.com/Renhuai123/ziwei-doushu">ziwei-doushu</a></td>
+<td>想搞明白排盘规则的人</td>
+<td>18,009</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="https://github.com/sherlock-project/sherlock">Sherlock</a></td>
+<td>做隐私自查、OSINT 的人</td>
+<td>111,279</td>
+</tr>
+</tbody></table>
+<p>开源项目最值钱的不是「免费」，是<strong>你能看见它怎么做的</strong>。排盘口径不一致、截图工具偷偷上传图片、电视开机先播十五秒广告——这些问题只有把代码摊开才解释得清楚。</p>
+<p>如果这几个里面有你用得上的，去给作者点个 Star。这大概是开源世界里最便宜的付费方式了。</p>
+<hr>
+<p><em>Star 数据截至 2026-11-14，仅供参考，随时会涨。</em></p>
+</article><div class="post-copyright"><div class="copyright-cc-box"><i class="anzhiyufont anzhiyu-icon-copyright"></i></div><div class="post-copyright__author_box"><a class="post-copyright__author_img" href="/" title="头像"><img class="post-copyright__author_img_back" src="https://bu.dusays.com/2026/05/07/69fc82a9b97cb.jpg" title="头像" alt="头像"><img class="post-copyright__author_img_front" src="https://bu.dusays.com/2026/05/07/69fc82a9b97cb.jpg" title="头像" alt="头像"></a><div class="post-copyright__author_name">liuxk</div><div class="post-copyright__author_desc"></div></div><div class="post-copyright__post__info"><a class="post-copyright__original" title="该文章为原创文章，注意版权协议" href="http://www.liuxk.online/2026/11/15/2026-11-14-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/">原创</a><a class="post-copyright-title"><span onclick="rm.copyPageUrl('http://www.liuxk.online/2026/11/15/2026-11-14-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/')">最近总结的一些好用的开源项目</span></a></div><div class="post-tools" id="post-tools"><div class="post-tools-left"><div class="rewardLeftButton"><div class="post-reward" onclick="anzhiyu.addRewardMask()"><div class="reward-button button--animated" title="赞赏作者"><i class="anzhiyufont anzhiyu-icon-hand-heart-fill"></i>打赏作者</div><div class="reward-main"><div class="reward-all"><span class="reward-title">感谢你赐予我前进的力量</span><ul class="reward-group"><li class="reward-item"><a href="/img/wxzf.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wxzf.jpg" alt="微信"/></a><div class="post-qr-code-desc">微信</div></li><li class="reward-item"><a href="/img/zfbzf.jpg" target="_blank"><img class="post-qr-code-img" src="/img/zfbzf.jpg" alt="支付宝"/></a><div class="post-qr-code-desc">支付宝</div></li></ul><a class="reward-main-btn" href="/about/#about-reward" target="_blank"><div class="reward-text">赞赏者名单</div><div class="reward-dec">因为你们的支持让我意识到写文章的价值🙏</div></a></div></div></div><div id="quit-box" onclick="anzhiyu.removeRewardMask()" style="display: none"></div></div><div class="shareRight"><div class="share-link mobile"><div class="share-qrcode"><div class="share-button" title="使用手机访问这篇文章"><i class="anzhiyufont anzhiyu-icon-qrcode"></i></div><div class="share-main"><div class="share-main-all"><div id="qrcode" title="http://www.liuxk.online/2026/11/15/2026-11-14-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/"></div><div class="reward-dec">使用手机访问这篇文章</div></div></div></div></div><div class="share-link weibo"><a class="share-button" target="_blank" href="https://service.weibo.com/share/share.php?title=最近总结的一些好用的开源项目&amp;url=http://www.liuxk.online/2026/11/15/2026-11-14-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/&amp;pic=https://bu.dusays.com/2026/11/15/6af9b06e0cabc.webp" rel="external nofollow noreferrer noopener"><i class="anzhiyufont anzhiyu-icon-weibo"></i></a></div><script>function copyCurrentPageUrl() {
+  var currentPageUrl = window.location.href;
+  var input = document.createElement("input");
+  input.setAttribute("value", currentPageUrl);
+  document.body.appendChild(input);
+  input.select();
+  input.setSelectionRange(0, 99999);
+  document.execCommand("copy");
+  document.body.removeChild(input);
+}</script><div class="share-link copyurl"><div class="share-button" id="post-share-url" title="复制链接" onclick="copyCurrentPageUrl()"><i class="anzhiyufont anzhiyu-icon-link"></i></div></div></div></div></div><div class="post-copyright__notice"><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="http://www.liuxk.online" target="_blank">Z☡z·时光</a>！</span></div></div><div class="post-tools-right"><div class="tag_share"><div class="post-meta__box"><div class="post-meta__box__tag-list"><a class="post-meta__box__tags" href="/tags/%E5%BC%80%E6%BA%90/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>开源<span class="tagsPageCount">1</span></a><a class="post-meta__box__tags" href="/tags/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>效率工具<span class="tagsPageCount">1</span></a><a class="post-meta__box__tags" href="/tags/Windows/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>Windows<span class="tagsPageCount">1</span></a><a class="post-meta__box__tags" href="/tags/%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>软件推荐<span class="tagsPageCount">1</span></a></div></div></div><div class="post_share"><div class="social-share" data-image="https://bu.dusays.com/2026/11/15/6af9b06e0cabc.webp" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.cbd.int/butterfly-extsrc@1.1.3/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"/><script src="https://cdn.cbd.int/butterfly-extsrc@1.1.3/sharejs/dist/js/social-share.min.js" defer="defer"></script></div></div><nav class="pagination-post" id="pagination"><div class="prev-post pull-full"><a href="/2026/08/23/2026-08-23-%E5%8A%A0%E5%AF%86%E6%96%87%E7%AB%A0%E6%B5%8B%E8%AF%95/"><img class="prev-cover" src="https://bu.dusays.com/2026/08/23/6a8aacbdeb38c.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="pagination-info"><div class="label">上一篇</div><div class="prev_info">尝试一下吗</div></div></a></div></nav><hr/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="anzhiyufont anzhiyu-icon-comments"></i><span> 评论</span></div><div class="comment-randomInfo"><a onclick="anzhiyu.addRandomCommentInfo()" href="javascript:void(0)">匿名评论</a><a href="/privacy" style="margin-left: 4px">隐私政策</a></div><div class="comment-tips" id="comment-tips"><span>✅ 你无需删除空行，直接评论以获取最佳展示效果</span></div></div><div class="comment-wrap"><div><div id="twikoo-wrap"></div></div></div></div><div class="comment-barrage"></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="card-content"><div class="author-info__sayhi" id="author-info__sayhi" onclick="anzhiyu.changeSayHelloText()"></div><div class="author-info-avatar"><img class="avatar-img" src="https://bu.dusays.com/2026/05/07/69fc82a9b97cb.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/><div class="author-status"><img class="g-status" src="/img/1.gif" alt="status"/></div></div><div class="author-info__description"><div style="line-height:1.38;margin:0.6rem 0;text-align:justify;color:rgba(255, 255, 255, 0.8);">欢迎来到我的博客~</div><div style="line-height:1.38;margin:0.6rem 0;text-align:justify;color:rgba(255, 255, 255, 0.8);"><b style="color:#fff">始终怀揣着最初的梦想~</b></div></div><div class="author-info__bottom-group"><a class="author-info__bottom-group-left" href="/"><h1 class="author-info__name">liuxk</h1><div class="author-info__desc"></div></a><div class="card-info-social-icons is-center"><a class="social-icon faa-parent animated-hover" href="https://space.bilibili.com/" target="_blank" title="BiliBili"><svg class="icon faa-tada" aria-hidden="true"><use xlink:href="#icon-bilibili"></use></svg></a><a class="social-icon faa-parent animated-hover" href="https://res.abeim.cn/api/qq/?qq=2337961758" target="_blank" title="QQ"><svg class="icon faa-tada" aria-hidden="true"><use xlink:href="#icon-QQ"></use></svg></a><a class="social-icon faa-parent animated-hover" href="https://kugou.com/" target="_blank" title="音乐"><svg class="icon faa-tada" aria-hidden="true"><use xlink:href="#icon-tubiaozhizuomobanyihuifu-"></use></svg></a></div></div></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-bullhorn anzhiyu-shake"></i><span>公告</span></div><div class="announcement_content"><div id="welcome-info"></div></div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-bars"></i><span>文章目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81fly-island%EF%BC%9A%E6%8A%8A-iPhone-%E7%9A%84%E3%80%8C%E7%81%B5%E5%8A%A8%E5%B2%9B%E3%80%8D%E6%90%AC%E5%88%B0-Windows-%E6%A1%8C%E9%9D%A2"><span class="toc-number">1.</span> <span class="toc-text">一、fly-island：把 iPhone 的「灵动岛」搬到 Windows 桌面</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%83%E8%A7%A3%E5%86%B3%E7%9A%84%E9%97%AE%E9%A2%98"><span class="toc-number">1.1.</span> <span class="toc-text">它解决的问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%B8%E5%BF%83%E8%83%BD%E5%8A%9B"><span class="toc-number">1.2.</span> <span class="toc-text">核心能力</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85"><span class="toc-number">1.3.</span> <span class="toc-text">安装</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81Tendedero%EF%BC%9A%E6%88%AA%E5%9B%BE%E5%92%8C%E5%89%AA%E8%B4%B4%E6%9D%BF%EF%BC%8C%E5%85%A8%E6%8C%82%E5%88%B0%E5%B1%8F%E5%B9%95%E9%A1%B6%E4%B8%8A%E6%99%92%E7%9D%80"><span class="toc-number">2.</span> <span class="toc-text">二、Tendedero：截图和剪贴板，全挂到屏幕顶上晒着</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%83%E8%A7%A3%E5%86%B3%E7%9A%84%E9%97%AE%E9%A2%98-1"><span class="toc-number">2.1.</span> <span class="toc-text">它解决的问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%B8%E5%BF%83%E8%83%BD%E5%8A%9B-1"><span class="toc-number">2.2.</span> <span class="toc-text">核心能力</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%BF%99%E5%A5%97%E6%89%8B%E5%8A%BF%E6%98%AF%E6%88%91%E8%A7%81%E8%BF%87%E6%9C%80%E9%A1%BA%E7%9A%84"><span class="toc-number">2.3.</span> <span class="toc-text">这套手势是我见过最顺的</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85-1"><span class="toc-number">2.4.</span> <span class="toc-text">安装</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E7%BB%99%E7%94%B5%E8%A7%86%E3%80%8C%E5%8E%BB%E5%B9%BF%E5%91%8A-%E6%8D%A2%E6%A1%8C%E9%9D%A2%E3%80%8D%EF%BC%9A%E4%B8%A4%E4%B8%AA%E9%A1%B9%E7%9B%AE%E6%89%93%E9%85%8D%E5%90%88"><span class="toc-number">3.</span> <span class="toc-text">三、给电视「去广告 + 换桌面」：两个项目打配合</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#3-1-CleanYourTV-%E2%80%94%E2%80%94-%E6%8A%8A%E5%B9%BF%E5%91%8A%E6%9C%8D%E5%8A%A1%E5%92%8C%E9%A2%84%E8%A3%85%E3%80%8C%E5%85%B3%E6%8E%89%E3%80%8D"><span class="toc-number">3.1.</span> <span class="toc-text">3.1 CleanYourTV —— 把广告服务和预装「关掉」</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-2-Aerial-%E2%80%94%E2%80%94-%E5%9B%BD%E4%BA%A7%E7%94%B5%E8%A7%86%E8%83%BD%E7%94%A8%E7%9A%84%E5%B9%B2%E5%87%80%E6%A1%8C%E9%9D%A2"><span class="toc-number">3.2.</span> <span class="toc-text">3.2 Aerial —— 国产电视能用的干净桌面</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E6%80%8E%E4%B9%88%E9%85%8D%E5%90%88%E7%94%A8"><span class="toc-number">3.3.</span> <span class="toc-text">两个怎么配合用</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81ziwei-doushu%EF%BC%9A%E6%8A%8A%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B0%E6%8E%92%E7%9B%98%E7%AE%97%E6%B3%95%E6%91%8A%E5%BC%80%E6%BA%90%E4%BA%86"><span class="toc-number">4.</span> <span class="toc-text">四、ziwei-doushu：把紫微斗数排盘算法摊开源了</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%83%E6%98%AF%E4%BB%80%E4%B9%88"><span class="toc-number">4.1.</span> <span class="toc-text">它是什么</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8A%80%E6%9C%AF%E4%B8%8A%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E5%9C%B0%E6%96%B9"><span class="toc-number">4.2.</span> <span class="toc-text">技术上有意思的地方</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85-%E6%9C%AC%E5%9C%B0%E8%B7%91%E8%B5%B7%E6%9D%A5"><span class="toc-number">4.3.</span> <span class="toc-text">安装 &#x2F; 本地跑起来</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81Sherlock%EF%BC%9A%E4%B8%80%E4%B8%AA%E7%94%A8%E6%88%B7%E5%90%8D%EF%BC%8C%E6%9F%A5%E9%81%8D%E5%85%A8%E7%BD%91"><span class="toc-number">5.</span> <span class="toc-text">五、Sherlock：一个用户名，查遍全网</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%83%E8%A7%A3%E5%86%B3%E7%9A%84%E9%97%AE%E9%A2%98-2"><span class="toc-number">5.1.</span> <span class="toc-text">它解决的问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%85%B8%E5%9E%8B%E8%BE%93%E5%87%BA"><span class="toc-number">5.2.</span> <span class="toc-text">典型输出</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85-2"><span class="toc-number">5.3.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%B8%B8%E7%94%A8%E5%A7%BF%E5%8A%BF"><span class="toc-number">5.4.</span> <span class="toc-text">常用姿势</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%80%E5%90%8E"><span class="toc-number">6.</span> <span class="toc-text">最后</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-history"></i><span>最近发布</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/11/15/2026-11-14-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/" title="最近总结的一些好用的开源项目"><img src="https://bu.dusays.com/2026/11/15/6af9b06e0cabc.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="最近总结的一些好用的开源项目"/></a><div class="content"><a class="title" href="/2026/11/15/2026-11-14-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE/" title="最近总结的一些好用的开源项目">最近总结的一些好用的开源项目</a><time datetime="2026-11-15T12:00:00.000Z" title="发表于 2026-11-15 20:00:00">2026-11-15</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/08/23/2026-08-23-%E5%8A%A0%E5%AF%86%E6%96%87%E7%AB%A0%E6%B5%8B%E8%AF%95/" title="尝试一下吗"><img src="https://bu.dusays.com/2026/08/23/6a8aacbdeb38c.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="尝试一下吗"/></a><div class="content"><a class="title" href="/2026/08/23/2026-08-23-%E5%8A%A0%E5%AF%86%E6%96%87%E7%AB%A0%E6%B5%8B%E8%AF%95/" title="尝试一下吗">尝试一下吗</a><time datetime="2026-08-23T07:30:00.000Z" title="发表于 2026-08-23 15:30:00">2026-08-23</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/01/16/2026-01-16-3d%E7%B2%92%E5%AD%90%E6%95%88%E6%9E%9C/" title="最近很火的3D粒子"><img src="https://bu.dusays.com/2026/05/07/69fc94bbe0246.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="最近很火的3D粒子"/></a><div class="content"><a class="title" href="/2026/01/16/2026-01-16-3d%E7%B2%92%E5%AD%90%E6%95%88%E6%9E%9C/" title="最近很火的3D粒子">最近很火的3D粒子</a><time datetime="2026-01-16T02:19:03.000Z" title="发表于 2026-01-16 10:19:03">2026-01-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/01/16/2026-01-12-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E8%BD%AF%E4%BB%B6/" title="关于电脑的一些好用的软件"><img src="https://bu.dusays.com/2026/05/07/69fc94bbe3501.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="关于电脑的一些好用的软件"/></a><div class="content"><a class="title" href="/2026/01/16/2026-01-12-%E4%B8%80%E4%BA%9B%E5%A5%BD%E7%94%A8%E7%9A%84%E8%BD%AF%E4%BB%B6/" title="关于电脑的一些好用的软件">关于电脑的一些好用的软件</a><time datetime="2026-01-16T01:19:03.000Z" title="发表于 2026-01-16 09:19:03">2026-01-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/01/05/2025-08-04-60s%E8%AF%BB%E6%87%82%E4%B8%96%E7%95%8C/" title="新闻(每日自动更新)"><img src="https://bu.dusays.com/2026/05/07/69fc94bbe11f4.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="新闻(每日自动更新)"/></a><div class="content"><a class="title" href="/2026/01/05/2025-08-04-60s%E8%AF%BB%E6%87%82%E4%B8%96%E7%95%8C/" title="新闻(每日自动更新)">新闻(每日自动更新)</a><time datetime="2026-01-05T02:11:42.512Z" title="发表于 2026-01-05 10:11:42">2026-01-05</time></div></div></div></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div id="footer_deal"><a class="deal_link" href="/null" title="email"><i class="anzhiyufont anzhiyu-icon-envelope"></i></a><a class="deal_link" target="_blank" rel="noopener" href="https://weibo.com/" title="微博"><i class="anzhiyufont anzhiyu-icon-weibo"></i></a><a class="deal_link" target="_blank" rel="noopener" href="https://www.facebook.com/" title="facebook"><i class="anzhiyufont anzhiyu-icon-facebook1"></i></a><img class="footer_mini_logo" title="返回顶部" alt="返回顶部" onclick="anzhiyu.scrollToDest(0, 500)" src="https://bu.dusays.com/2026/05/07/69fc82a9b97cb.jpg" size="50px"/><a class="deal_link" target="_blank" rel="noopener" href="https://github.com/" title="Github"><i class="anzhiyufont anzhiyu-icon-github"></i></a><a class="deal_link" target="_blank" rel="noopener" href="https://space.bilibili.com/" title="Bilibili"><i class="anzhiyufont anzhiyu-icon-bilibili"></i></a><a class="deal_link" target="_blank" rel="noopener" href="https://v.douyin.com/" title="抖音"><i class="anzhiyufont anzhiyu-icon-tiktok"></i></a></div><div id="workboard"><img class="workSituationImg boardsign" src="/img/svg/sunFlower-营业中-6adea8.svg" alt="距离月入25k也就还差一个大佬带我~" title="距离月入25k也就还差一个大佬带我~"/><div id="runtimeTextTip"></div></div><div class="footer_custom_text">「故事在此停笔，但墨迹未干。你读的是我的昨天，而明天正在路上———若好奇结局，不妨等等看...」✨</div><p id="ghbdages"><a class="github-badge" target="_blank" href="https://hexo.io/" style="margin-inline:5px" data-title="博客框架为Hexo_v5.4.0" title="博客框架为Hexo_v5.4.0"><img src="https://npm.elemecdn.com/anzhiyu-blog@2.1.5/img/badge/Frame-Hexo.svg" alt="博客框架为Hexo_v5.4.0"/></a><a class="github-badge" target="_blank" href="https://butterfly.js.org/" style="margin-inline:5px" data-title="借鉴butterfly" title="借鉴butterfly"><img src="https://img.shields.io/badge/Theme-Butterfly-6513df?style=flat&amp;logo=bitdefender" alt="借鉴butterfly"/></a><a class="github-badge" target="_blank" href="https://www.jsdelivr.com/" style="margin-inline:5px" data-title="jsDelivr加速" title="jsDelivr加速"><img src="https://img.shields.io/badge/CDN-jsDelivr-orange?style=flat&amp;logo=jsDelivr" alt="jsDelivr加速"/></a><a class="github-badge" target="_blank" href="https://blog.anheyu.com/" style="margin-inline:5px" data-title="本站使用AnZhiYu主题" title="本站使用AnZhiYu主题"><img src="https://npm.elemecdn.com/anzhiyu-theme-static@1.0.9/img/Theme-AnZhiYu-2E67D3.svg" alt="本站使用AnZhiYu主题"/></a><a class="github-badge" target="_blank" href="https://www.dogecloud.com/" style="margin-inline:5px" data-title="本站使用多吉云为静态资源提供CDN加速" title="本站使用多吉云为静态资源提供CDN加速"><img src="https://npm.elemecdn.com/anzhiyu-blog@2.2.0/img/badge/CDN-多吉云-3693F3.svg" alt="本站使用多吉云为静态资源提供CDN加速"/></a><a class="github-badge" target="_blank" href="https://github.com/" style="margin-inline:5px" data-title="本站项目由Github托管" title="本站项目由Github托管"><img src="https://npm.elemecdn.com/anzhiyu-blog@2.1.5/img/badge/Source-Github.svg" alt="本站项目由Github托管"/></a><a class="github-badge" target="_blank" href="http://creativecommons.org/licenses/by-nc-sa/4.0/" style="margin-inline:5px" data-title="本站采用知识共享署名-非商业性使用-相同方式共享4.0国际许可协议进行许可" title="本站采用知识共享署名-非商业性使用-相同方式共享4.0国际许可协议进行许可"><img src="https://npm.elemecdn.com/anzhiyu-blog@2.2.0/img/badge/Copyright-BY-NC-SA.svg" alt="本站采用知识共享署名-非商业性使用-相同方式共享4.0国际许可协议进行许可"/></a></p></div><div id="footer-animal"><div class="animal-wall"></div><img class="animal entered loaded" src="https://bu.dusays.com/2024/10/20/6714876d5df6e.png" onerror="this.onerror=null;this.src='/img/404.jpg';" data-lazy-src="https://bu.dusays.com/2025/09/08/68be7e39758fd.webp" alt="动物" data-ll-status="loaded"/></div><div id="footer-bar"><div class="footer-bar-links"><div class="footer-bar-left"><div id="footer-bar-tips"><div class="copyright">&copy;2025 - 2026 By <a class="footer-bar-link" href="/" title="liuxk" target="_blank">liuxk</a></div></div><div id="footer-type-tips"></div><div class="js-pjax"><script>function subtitleType () {
+  fetch('https://v1.hitokoto.cn')
+    .then(response => response.json())
+    .then(data => {
+      if (true) {
+        const from = '出自 ' + data.from
+        const sub = []
+        sub.unshift(data.hitokoto, from)
+        window.typed = new Typed('#footer-type-tips', {
+          strings: sub,
+          startDelay: 300,
+          typeSpeed: 150,
+          loop: true,
+          backSpeed: 50,
+        })
+      } else {
+        document.getElementById('footer-type-tips').innerHTML = data.hitokoto
+      }
+    })
+}
+
+if (true) {
+  if (typeof Typed === 'function') {
+    subtitleType()
+  } else {
+    getScript('https://cdn.cbd.int/typed.js@2.1.0/dist/typed.umd.js').then(subtitleType)
+  }
+} else {
+  subtitleType()
+}
+</script></div></div><div class="footer-bar-right"><a class="footer-bar-link" target="_blank" rel="noopener" href="https://github.com/anzhiyu-c/hexo-theme-anzhiyu" title="主题">主题</a><a class="footer-bar-link" target="_blank" rel="noopener" href="https://image.anheyu.com" title="图床">图床</a><a class="footer-bar-link" target="_blank" rel="noopener" href="https://memoty48.github.io/memory48.github.io/" title="寻找记忆">寻找记忆</a><a class="footer-bar-link cc" href="/copyright" title="cc协议"><i class="anzhiyufont anzhiyu-icon-copyright-line"></i><i class="anzhiyufont anzhiyu-icon-creative-commons-by-line"></i><i class="anzhiyufont anzhiyu-icon-creative-commons-nc-line"></i><i class="anzhiyufont anzhiyu-icon-creative-commons-nd-line"></i></a></div></div></div></footer></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="sidebar-site-data site-data is-center"><a href="/archives/" title="archive"><div class="headline">文章</div><div class="length-num">12</div></a><a href="/tags/" title="tag"><div class="headline">标签</div><div class="length-num">17</div></a><a href="/categories/" title="category"><div class="headline">分类</div><div class="length-num">12</div></a></div><span class="sidebar-menu-item-title">功能</span><div class="sidebar-menu-item"><a class="darkmode_switchbutton menu-child" href="javascript:void(0);" title="白/夜模式切换"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i><span>白/夜模式切换</span></a></div><div class="back-menu-list-groups"><div class="back-menu-list-group"><div class="back-menu-list-title">网页</div><div class="back-menu-list"><a class="back-menu-item" href="https://www.liuxk.online/" title="博客"><img class="back-menu-item-icon" src="/img/favicon.ico" alt="博客"/><span class="back-menu-item-text">博客</span></a></div></div><div class="back-menu-list-group"><div class="back-menu-list-title">推荐壁纸</div><div class="back-menu-list"><a class="back-menu-item" target="_blank" rel="noopener" href="https://haowallpaper.com/" title="哲风壁纸"><img class="back-menu-item-icon" src="https://image.anheyu.com/favicon.ico" alt="哲风壁纸"/><span class="back-menu-item-text">哲风壁纸</span></a></div></div></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 文章</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><i class="anzhiyufont anzhiyu-icon-box-archive faa-tada" style="font-size: 0.9em;"></i><span> 隧道</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><i class="anzhiyufont anzhiyu-icon-shapes faa-tada" style="font-size: 0.9em;"></i><span> 分类</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags faa-tada" style="font-size: 0.9em;"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 网站</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/link/"><i class="anzhiyufont anzhiyu-icon-link faa-tada" style="font-size: 0.9em;"></i><span> 友人帐</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/update/"><i class="anzhiyufont anzhiyu-icon-book faa-tada" style="font-size: 0.9em;"></i><span> 时间线</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/story/"><i class="anzhiyufont anzhiyu-icon-envelope faa-tada" style="font-size: 0.9em;"></i><span> 故事</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/comments/"><i class="anzhiyufont anzhiyu-icon-envelope faa-tada" style="font-size: 0.9em;"></i><span> 留言板</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 我的</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/music/"><i class="anzhiyufont anzhiyu-icon-music faa-tada" style="font-size: 0.9em;"></i><span> 音乐馆</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/album/"><i class="anzhiyufont anzhiyu-icon-images faa-tada" style="font-size: 0.9em;"></i><span> 相册集</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/air-conditioner/"><i class="anzhiyufont anzhiyu-icon-fan faa-tada" style="font-size: 0.9em;"></i><span> 小空调</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 关于</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/about/"><i class="anzhiyufont anzhiyu-icon-paper-plane faa-tada" style="font-size: 0.9em;"></i><span> 关于本人</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/essay/"><i class="anzhiyufont anzhiyu-icon-lightbulb faa-tada" style="font-size: 0.9em;"></i><span> 即刻</span></a></li><li><a class="site-page child faa-parent animated-hover" href="javascript:toRandomPost()"><i class="anzhiyufont anzhiyu-icon-shoe-prints1 faa-tada" style="font-size: 0.9em;"></i><span> 随便逛逛</span></a></li></ul></div></div><span class="sidebar-menu-item-title">标签</span><div class="card-tags"><div class="item-headline"></div><div class="card-tag-cloud"><a href="/tags/3D%E6%89%8B%E5%8A%BF%E7%B2%92%E5%AD%90%E5%9B%BE%E5%BD%A2/" style="font-size: 0.88rem;">3D手势粒子图形<sup>1</sup></a><a href="/tags/MBTI/" style="font-size: 0.88rem;">MBTI<sup>1</sup></a><a href="/tags/Markdown/" style="font-size: 0.88rem;">Markdown<sup>1</sup></a><a href="/tags/Windows/" style="font-size: 0.88rem;">Windows<sup>1</sup></a><a href="/tags/js%E5%90%8C%E6%AD%A5%E4%B8%8E%E5%BC%82%E6%AD%A5%E4%BB%BB%E5%8A%A1/" style="font-size: 0.88rem;">js同步与异步任务<sup>1</sup></a><a href="/tags/this%E7%94%A8%E6%B3%95/" style="font-size: 0.88rem;">this用法<sup>1</sup></a><a href="/tags/%E4%BA%BA%E6%A0%BC%E6%B5%8B%E8%AF%95/" style="font-size: 0.88rem;">人格测试<sup>1</sup></a><a href="/tags/%E5%A4%96%E6%8C%82%E6%A0%87%E7%AD%BE/" style="font-size: 0.88rem;">外挂标签<sup>1</sup></a><a href="/tags/%E5%BC%80%E6%BA%90/" style="font-size: 0.88rem;">开源<sup>1</sup></a><a href="/tags/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/" style="font-size: 0.88rem;">效率工具<sup>1</sup></a><a href="/tags/%E6%AF%8F%E6%97%A5%E5%9B%BD%E9%99%85%E6%96%B0%E9%97%BB/" style="font-size: 0.88rem;">每日国际新闻<sup>1</sup></a><a href="/tags/%E7%94%B5%E8%84%91%E5%BF%85%E8%A3%85%E8%BD%AF%E4%BB%B6/" style="font-size: 0.88rem;">电脑必装软件<sup>1</sup></a><a href="/tags/%E8%B6%85%E6%B8%85%E5%A3%81%E7%BA%B8/" style="font-size: 0.88rem;">超清壁纸<sup>1</sup></a><a href="/tags/%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90/" style="font-size: 0.88rem;">软件推荐<sup>1</sup></a><a href="/tags/%E9%9A%BE%E9%A2%98%E4%B9%8B%E4%BB%8A%E6%99%9A%E5%90%83%E4%BB%80%E4%B9%88/" style="font-size: 0.88rem;">难题之今晚吃什么<sup>1</sup></a><a href="/tags/%E9%9C%80%E8%A6%81%E5%AF%86%E7%A0%81%E8%BF%9B%E5%85%A5/" style="font-size: 0.88rem;">需要密码进入<sup>1</sup></a><a href="/tags/%E9%A3%9F%E8%B0%B1/" style="font-size: 0.88rem;">食谱<sup>1</sup></a></div></div><hr/></div></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="anzhiyufont anzhiyu-icon-book-open"></i></button><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="anzhiyufont anzhiyu-icon-arrows-left-right"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="anzhiyufont anzhiyu-icon-gear"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="anzhiyufont anzhiyu-icon-list-ul"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="anzhiyufont anzhiyu-icon-comments"></i></a><a id="switch-commentBarrage" href="javascript:anzhiyu.switchCommentBarrage();" title="开关弹幕"><i class="anzhiyufont anzhiyu-icon-danmu"></i></a><button id="go-up" type="button" title="回到顶部"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i></button></div></div><div id="nav-music"><a id="nav-music-hoverTips" onclick="anzhiyu.musicToggle()" accesskey="m">播放音乐</a><div id="console-music-bg"></div><meting-js id="14044452884" server="netease" type="playlist" mutex="true" preload="none" theme="var(--anzhiyu-main)" data-lrctype="0" order="random" volume="0.6"></meting-js></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="anzhiyufont anzhiyu-icon-xmark"></i></button></nav><div class="is-center" id="loading-database"><i class="anzhiyufont anzhiyu-icon-spinner anzhiyu-pulse-icon"></i><span>  数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"/></div></div><hr/><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div id="rightMenu"><div class="rightMenu-group rightMenu-small"><div class="rightMenu-item" id="menu-backward"><i class="anzhiyufont anzhiyu-icon-arrow-left"></i></div><div class="rightMenu-item" id="menu-forward"><i class="anzhiyufont anzhiyu-icon-arrow-right"></i></div><div class="rightMenu-item" id="menu-refresh"><i class="anzhiyufont anzhiyu-icon-arrow-rotate-right" style="font-size: 1rem;"></i></div><div class="rightMenu-item" id="menu-top"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i></div></div><div class="rightMenu-group rightMenu-line rightMenuPlugin"><div class="rightMenu-item" id="menu-copytext"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制选中文本</span></div><div class="rightMenu-item" id="menu-pastetext"><i class="anzhiyufont anzhiyu-icon-paste"></i><span>粘贴文本</span></div><a class="rightMenu-item" id="menu-commenttext"><i class="anzhiyufont anzhiyu-icon-comment-medical"></i><span>引用到评论</span></a><div class="rightMenu-item" id="menu-newwindow"><i class="anzhiyufont anzhiyu-icon-window-restore"></i><span>新窗口打开</span></div><div class="rightMenu-item" id="menu-copylink"><i class="anzhiyufont anzhiyu-icon-link"></i><span>复制链接地址</span></div><div class="rightMenu-item" id="menu-copyimg"><i class="anzhiyufont anzhiyu-icon-images"></i><span>复制此图片</span></div><div class="rightMenu-item" id="menu-downloadimg"><i class="anzhiyufont anzhiyu-icon-download"></i><span>下载此图片</span></div><div class="rightMenu-item" id="menu-newwindowimg"><i class="anzhiyufont anzhiyu-icon-window-restore"></i><span>新窗口打开图片</span></div><div class="rightMenu-item" id="menu-search"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span>站内搜索</span></div><div class="rightMenu-item" id="menu-searchBaidu"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span>百度搜索</span></div><div class="rightMenu-item" id="menu-music-toggle"><i class="anzhiyufont anzhiyu-icon-play"></i><span>播放音乐</span></div><div class="rightMenu-item" id="menu-music-back"><i class="anzhiyufont anzhiyu-icon-backward"></i><span>切换到上一首</span></div><div class="rightMenu-item" id="menu-music-forward"><i class="anzhiyufont anzhiyu-icon-forward"></i><span>切换到下一首</span></div><div class="rightMenu-item" id="menu-music-playlist" onclick="window.open(&quot;https://y.qq.com/n/ryqq/playlist/14044452884&quot;, &quot;_blank&quot;);" style="display: none;"><i class="anzhiyufont anzhiyu-icon-radio"></i><span>查看所有歌曲</span></div><div class="rightMenu-item" id="menu-music-copyMusicName"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制歌名</span></div></div><div class="rightMenu-group rightMenu-line rightMenuOther"><a class="rightMenu-item menu-link" id="menu-randomPost"><i class="anzhiyufont anzhiyu-icon-shuffle"></i><span>随便逛逛</span></a><a class="rightMenu-item menu-link" href="/categories/"><i class="anzhiyufont anzhiyu-icon-cube"></i><span>博客分类</span></a><a class="rightMenu-item menu-link" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags"></i><span>文章标签</span></a></div><div class="rightMenu-group rightMenu-line rightMenuOther"><a class="rightMenu-item" id="menu-copy" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制地址</span></a><a class="rightMenu-item" id="menu-commentBarrage" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-message"></i><span class="menu-commentBarrage-text">关闭热评</span></a><a class="rightMenu-item" id="menu-darkmode" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i><span class="menu-darkmode-text">深色模式</span></a><a class="rightMenu-item" id="menu-translate" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-language"></i><span>轉為繁體</span></a></div></div><div id="rightmenu-mask"></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.cbd.int/@fancyapps/ui@5.0.28/dist/fancybox/fancybox.umd.js"></script><script src="https://cdn.cbd.int/instant.page@5.2.0/instantpage.js" type="module"></script><script src="https://cdn.cbd.int/vanilla-lazyload@17.8.5/dist/lazyload.iife.min.js"></script><script src="https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.js"></script><script>var meting_api = "https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r";
+</script><canvas id="universe"></canvas><script async src="/js/dark.js"></script><script>// 消除控制台打印
+var HoldLog = console.log;
+console.log = function () {};
+let now1 = new Date();
+queueMicrotask(() => {
+  //- const Log = function () {
+  //-   HoldLog.apply(console, arguments);
+  //- }; //在恢复前输出日志
+  //- const grt = new Date("06/01/2025 00:00:00"); //此处修改你的建站时间或者网站上线时间
+  //- now1.setTime(now1.getTime() + 250);
+  //- const days = (now1 - grt) / 1000 / 60 / 60 / 24;
+  //- const dnum = Math.floor(days);
+  //- const ascll = [
+  //-   `欢迎使用安知鱼!`,
+  //-   `生活明朗, 万物可爱`,
+  //-   `
+        
+  //-      █████╗ ███╗   ██╗███████╗██╗  ██╗██╗██╗   ██╗██╗   ██╗
+  //-     ██╔══██╗████╗  ██║╚══███╔╝██║  ██║██║╚██╗ ██╔╝██║   ██║
+  //-     ███████║██╔██╗ ██║  ███╔╝ ███████║██║ ╚████╔╝ ██║   ██║
+  //-     ██╔══██║██║╚██╗██║ ███╔╝  ██╔══██║██║  ╚██╔╝  ██║   ██║
+  //-     ██║  ██║██║ ╚████║███████╗██║  ██║██║   ██║   ╚██████╔╝
+  //-     ╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝╚═╝   ╚═╝    ╚═════╝
+        
+  //-       `,
+  //-   "已上线",
+  //-   dnum,
+  //-   "天",
+  //-   "©2025 By 安知鱼 V1.6.14",
+  //- ];
+  //- const ascll2 = [`NCC2-036`, `调用前置摄像头拍照成功，识别为【小笨蛋】.`, `Photo captured: `, `🤪`];
+
+  //- setTimeout(
+  //-   Log.bind(
+  //-     console,
+  //-     `\n%c${ascll[0]} %c ${ascll[1]} %c ${ascll[2]} %c${ascll[3]}%c ${ascll[4]}%c ${ascll[5]}\n\n%c ${ascll[6]}\n`,
+  //-     "color:#425AEF",
+  //-     "",
+  //-     "color:#425AEF",
+  //-     "color:#425AEF",
+  //-     "",
+  //-     "color:#425AEF",
+  //-     ""
+  //-   )
+  //- );
+  //- setTimeout(
+  //-   Log.bind(
+  //-     console,
+  //-     `%c ${ascll2[0]} %c ${ascll2[1]} %c \n${ascll2[2]} %c\n${ascll2[3]}\n`,
+  //-     "color:white; background-color:#4fd953",
+  //-     "",
+  //-     "",
+  //-     'background:url("https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/tinggge.gif") no-repeat;font-size:450%'
+  //-   )
+  //- );
+
+  //- setTimeout(Log.bind(console, "%c WELCOME %c 你好，小笨蛋.", "color:white; background-color:#4f90d9", ""));
+
+  //- setTimeout(
+  //-   console.warn.bind(
+  //-     console,
+  //-     "%c ⚡ Powered by 安知鱼 %c 你正在访问 liuxk 的博客.",
+  //-     "color:white; background-color:#f0ad4e",
+  //-     ""
+  //-   )
+  //- );
+
+  //- setTimeout(Log.bind(console, "%c W23-12 %c 你已打开控制台.", "color:white; background-color:#4f90d9", ""));
+
+  //- setTimeout(
+    //- console.warn.bind(console, "%c S013-782 %c 你现在正处于监控中.", "color:white; background-color:#d9534f", "")
+  //- );
+});</script><script async src="/anzhiyu/random.js"></script><script async="async">(function () {
+  var grt = new Date("06/01/2025 00:00:00"); //设置网站上线时间
+  var now = new Date();
+  var dnum;
+  var hnum;
+  var mnum;
+  var snum;
+  var nowHour;
+
+  // 计算并更新天数、小时数、分钟数和秒数
+  function updateTime() {
+    now = new Date(); // 更新 now 的值
+    nowHour = now.getHours(); // 更新 nowHour 的值
+    var days = (now - grt) / 1000 / 60 / 60 / 24;
+    dnum = Math.floor(days);
+    var hours = (now - grt) / 1000 / 60 / 60 - 24 * dnum;
+    hnum = Math.floor(hours);
+    if (String(hnum).length == 1) {
+      hnum = "0" + hnum;
+    }
+    var minutes = (now - grt) / 1000 / 60 - 24 * 60 * dnum - 60 * hnum;
+    mnum = Math.floor(minutes);
+    if (String(mnum).length == 1) {
+      mnum = "0" + mnum;
+    }
+    var seconds = (now - grt) / 1000 - 24 * 60 * 60 * dnum - 60 * 60 * hnum - 60 * mnum;
+    snum = Math.round(seconds);
+    if (String(snum).length == 1) {
+      snum = "0" + snum;
+    }
+  }
+
+  // 更新网页中显示的网站运行时间
+  function updateHtml() {
+    const footer = document.getElementById("footer");
+    if (!footer) return
+    let currentTimeHtml = "";
+    if (nowHour < 18 && nowHour >= 9) {
+      // 如果是上班时间，默认就是"安知鱼-上班摸鱼中.svg"图片，不需要更改
+      currentTimeHtml = `本站居然运行了 ${dnum} 天<span id='runtime'> ${hnum} 小时 ${mnum} 分 ${snum} 秒 </span><i class='anzhiyufont anzhiyu-icon-heartbeat' style='color:red'></i>`;
+    } else {
+      // 如果是下班时间，插入"安知鱼-下班啦.svg"图片
+      let img = document.querySelector("#workboard .workSituationImg");
+      if (img != null) {
+        img.src = "/img/svg/sunFlower-打烊了-6adea8.svg";
+        img.title = "下班了就该开开心心的玩耍，嘿嘿~";
+        img.alt = "下班了就该开开心心的玩耍，嘿嘿~";
+      }
+
+      currentTimeHtml = `本站居然运行了 ${dnum} 天<span id='runtime'> ${hnum} 小时 ${mnum} 分 ${snum} 秒 </span><i class='anzhiyufont anzhiyu-icon-heartbeat' style='color:red'></i>`;
+    }
+
+    if (document.getElementById("runtimeTextTip")) {
+      document.getElementById("runtimeTextTip").innerHTML = currentTimeHtml;
+    }
+  }
+
+  setInterval(() => {
+    updateTime();
+    updateHtml();
+  }, 1000);
+})();</script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>(() => {
+  const init = () => {
+    twikoo.init(Object.assign({
+      el: '#twikoo-wrap',
+      envId: 'https://xktwikoo.liuxk.online',
+      region: '',
+      onCommentLoaded: () => {
+        anzhiyu.loadLightbox(document.querySelectorAll('#twikoo .tk-content img:not(.tk-owo-emotion)'))
+      }
+    }, null))
+  }
+
+  const loadTwikoo = () => {
+    if (typeof twikoo === 'object') setTimeout(runFn,0)
+    else getScript('https://cdn.cbd.int/twikoo@1.6.44/dist/twikoo.all.min.js').then(runFn)
+  }
+
+  const getCount = () => {
+    const countELement = document.getElementById('twikoo-count')
+    if(!countELement) return
+    twikoo.getCommentsCount({
+      envId: 'https://xktwikoo.liuxk.online',
+      region: '',
+      urls: [window.location.pathname],
+      includeReply: false
+    }).then(res => {
+      countELement.textContent = res[0].count
+    }).catch(err => {
+      console.error(err)
+    })
+  }
+
+  const runFn = () => {
+    init();
+    
+  }
+
+  if ('Twikoo' === 'Twikoo' || !true) {
+    if (true) anzhiyu.loadComment(document.getElementById('twikoo-wrap'), loadTwikoo)
+    else {
+      loadTwikoo()
+    }
+  } else {
+    window.loadOtherComment = loadTwikoo
+  }
+})()</script><input type="hidden" name="page-type" id="page-type" value="post"><script async src="/js/anzhiyu/comment_barrage.js"></script></div><script>window.addEventListener('load', () => {
+  const changeContent = (content) => {
+    if (content === '') return content
+
+    content = content.replace(/<img.*?src="(.*?)"?[^\>]+>/ig, '[图片]') // replace image link
+    content = content.replace(/<a[^>]+?href=["']?([^"']+)["']?[^>]*>([^<]+)<\/a>/gi, '[链接]') // replace url
+    content = content.replace(/<pre><code>.*?<\/pre>/gi, '[代码]') // replace code
+    content = content.replace(/<[^>]+>/g,"") // remove html tag
+
+    if (content.length > 150) {
+      content = content.substring(0,150) + '...'
+    }
+    return content
+  }
+
+  const getComment = () => {
+    const runTwikoo = () => {
+      twikoo.getRecentComments({
+        envId: 'https://xktwikoo.liuxk.online',
+        region: '',
+        pageSize: 6,
+        includeReply: true
+      }).then(function (res) {
+        const twikooArray = res.map(e => {
+          return {
+            'content': changeContent(e.comment),
+            'avatar': e.avatar,
+            'nick': e.nick,
+            'url': e.url + '#' + e.id,
+            'date': new Date(e.created).toISOString()
+          }
+        })
+
+        saveToLocal.set('twikoo-newest-comments', JSON.stringify(twikooArray), 10/(60*24))
+        generateHtml(twikooArray)
+      }).catch(function (err) {
+        const $dom = document.querySelector('#card-newest-comments .aside-list')
+        $dom.textContent= "无法获取评论，请确认相关配置是否正确"
+      })
+    }
+
+    if (typeof twikoo === 'object') {
+      runTwikoo()
+    } else {
+      getScript('https://cdn.cbd.int/twikoo@1.6.44/dist/twikoo.all.min.js').then(runTwikoo)
+    }
+  }
+
+  const generateHtml = array => {
+    let result = ''
+
+    if (array.length) {
+      for (let i = 0; i < array.length; i++) {
+        result += '<div class=\'aside-list-item\'>'
+
+        if (true) {
+          const name = 'data-lazy-src'
+          result += `<a href='${array[i].url}' class='thumbnail'><img ${name}='${array[i].avatar}' alt='${array[i].nick}'><div class='name'><span>${array[i].nick} </span></div></a>`
+        }
+        
+        result += `<div class='content'>
+        <a class='comment' href='${array[i].url}' title='${array[i].content}'>${array[i].content}</a>
+        <time datetime="${array[i].date}">${anzhiyu.diffDate(array[i].date, true)}</time></div>
+        </div>`
+      }
+    } else {
+      result += '没有评论'
+    }
+
+    let $dom = document.querySelector('#card-newest-comments .aside-list')
+    $dom && ($dom.innerHTML= result)
+    window.lazyLoadInstance && window.lazyLoadInstance.update()
+    window.pjax && window.pjax.refresh($dom)
+  }
+
+  const newestCommentInit = () => {
+    if (document.querySelector('#card-newest-comments .aside-list')) {
+      const data = saveToLocal.get('twikoo-newest-comments')
+      if (data) {
+        generateHtml(JSON.parse(data))
+      } else {
+        getComment()
+      }
+    }
+  }
+
+  newestCommentInit()
+  document.addEventListener('pjax:complete', newestCommentInit)
+})</script><script>var visitorMail = "";
+</script><script async data-pjax src="https://cdn.cbd.int/anzhiyu-theme-static@1.0.0/waterfall/waterfall.js"></script><script src="/js/wenzhangerweima/qrcode.min.js"></script><script src="/js/anzhiyu/right_click_menu.js"></script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.1.9/icon/ali_iconfont_css.css"><script async data-pjax src="/js/imgloaded.js?1"></script><script async src="//at.alicdn.com/t/c/font_4985042_f3h9475uiqc.js"></script><canvas class="fireworks" mobile="true"></canvas><script src="https://cdn.cbd.int/butterfly-extsrc@1.1.3/dist/fireworks.min.js"></script><script id="click-heart" src="https://cdn.cbd.int/butterfly-extsrc@1.1.3/dist/click-heart.min.js" async="async" mobile="true"></script><script id="click-show-text" src="https://cdn.cbd.int/butterfly-extsrc@1.1.3/dist/click-show-text.min.js" data-mobile="true" data-text="I,LOVE,YOU" data-fontsize="15px" data-random="true" async="async"></script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.0.0/aplayer/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdn.cbd.int/anzhiyu-blog-static@1.0.1/js/APlayer.min.js"></script><script src="https://cdn.cbd.int/hexo-anzhiyu-music@1.0.1/assets/js/Meting2.min.js"></script><script src="/js/meting-fallback.js"></script><script src="https://cdn.cbd.int/pjax@0.2.8/pjax.min.js"></script><script>let pjaxSelectors = ["meta[property=\"og:image\"]","meta[property=\"og:title\"]","meta[property=\"og:url\"]","meta[property=\"og:type\"]","meta[property=\"og:site_name\"]","meta[property=\"og:description\"]","head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+  // removeEventListener scroll 
+  anzhiyu.removeGlobalFnEvent('pjax')
+  anzhiyu.removeGlobalFnEvent('themeChange')
+
+  document.getElementById('rightside').classList.remove('rightside-show')
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', e => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="/js/busuanzi.pure.mini.js"></script><script charset="UTF-8" src="https://cdn.cbd.int/anzhiyu-theme-static@1.1.5/accesskey/accesskey.js"></script></div><div id="popup-window"><div class="popup-window-title">通知</div><div class="popup-window-divider"></div><div class="popup-window-content"><div class="popup-tip">你好呀</div><div class="popup-link"><i class="anzhiyufont anzhiyu-icon-arrow-circle-right"></i></div></div></div></body></html>
