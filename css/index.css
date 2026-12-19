@@ -13560,9 +13560,83 @@ h1.page-title + .tag-cloud-list {
     box-shadow: var(--anzhiyu-shadow-main);
   }
 }
+#mobile-music-toggle {
+  display: none;
+}
+@media screen and (max-width: 768px) {
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header.nav-fixed #nav {
+    z-index: 100;
+  }
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #mobile-music-toggle {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    color: var(--font-color);
+    background: transparent;
+    cursor: pointer;
+  }
+  #mobile-music-toggle .anzhiyu-icon-pause {
+    display: none;
+  }
+  body:has(#nav-music.playing) #mobile-music-toggle .anzhiyu-icon-play {
+    display: none;
+  }
+  body:has(#nav-music.playing) #mobile-music-toggle .anzhiyu-icon-pause {
+    display: block;
+  }
+}
+@media (max-width: 419px) {
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header.nav-fixed #nav {
+    padding-inline: 8px;
+  }
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header.nav-fixed #nav #nav-right > div {
+    margin-left: clamp(0px, calc(25vw - 90px), 8px);
+  }
+}
+@media (max-width: 359px) {
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header #nav {
+    padding-inline: 8px;
+  }
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header #nav #nav-right > div {
+    margin-left: 0;
+  }
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header.nav-fixed #nav #site-name .title {
+    font-size: 1rem;
+  }
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header.nav-fixed #nav #mobile-music-toggle {
+    width: 32px;
+  }
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header.nav-fixed #nav #nav-right .nav-button:not(#nav-totop) > a {
+    width: 30px;
+  }
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header.nav-fixed #nav #nav-totop.long,
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header.nav-fixed #nav #nav-totop.long a,
+  body:not([data-type="music"]):has(#nav-music .aplayer-button) #page-header.nav-fixed #nav #nav-totop.long #percent {
+    max-width: 60px;
+  }
+}
 @media screen and (max-width: 768px) {
   #nav {
     background: var(--anzhiyu-card-bg) !important;
+  }
+}
+@media screen and (max-width: 768px) {
+  #page-header.full_page:not(.nav-fixed) > #nav {
+    background: transparent !important;
+  }
+  #page-header.full_page:not(.nav-fixed) > #nav #site-name .title {
+    color: #fff !important;
+    filter: drop-shadow(0 1px 2px rgba(0,0,0,0.55));
+  }
+  #page-header.full_page:not(.nav-fixed) > #nav .back-home-button > i,
+  #page-header.full_page:not(.nav-fixed) > #nav #mobile-music-toggle > i,
+  #page-header.full_page:not(.nav-fixed) > #nav #nav-right > .nav-button > a > i,
+  #page-header.full_page:not(.nav-fixed) > #nav #toggle-menu > a > i {
+    color: #fff !important;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.65);
   }
 }
 @media screen and (max-width: 768px) {
