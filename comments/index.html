@@ -60,7 +60,7 @@
   isHome: false,
   isHighlightShrink: false,
   isToc: false,
-  postUpdate: '2026-12-25 11:03:42',
+  postUpdate: '2026-12-28 13:37:45',
   postMainColor: '',
 }</script><noscript><style type="text/css">
   #nav {
@@ -182,7 +182,7 @@
     document.getElementById('loading-box').classList.remove("loaded")
   }
 }
-// 首次进入默认保留 10 秒兜底。手机首页在 main.js 绑定菜单后即可展示，无需等待图片和统计。
+// 保留 10 秒兜底。手机首页先由 header/mobile-home.pug 接管抽屉，页头就绪即可展示。
 const pageTimeoutMs = 10000
 const initialTimer = setTimeout(finishInitialLoading, pageTimeoutMs)
 
@@ -210,8 +210,12 @@ function showHomeWhenReady() {
   document.addEventListener('home-wallpaper-ready', finishInitialLoading, { once: true })
 }
 
-// layout.pug 只在首页第一页发出此事件。监听 window 冒泡阶段，先执行 document 上的菜单初始化。
+// 手机无需等待页尾同步脚本。桌面仍在 main.js 初始化后检查壁纸。
 function onHomeHeaderReady() {
+  if (window.matchMedia('(max-width: 767px)').matches) {
+    finishInitialLoading()
+    return
+  }
   window.addEventListener('DOMContentLoaded', showHomeWhenReady)
 }
 
